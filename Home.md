@@ -9,5 +9,5 @@
 
 ### Appendix
 - A: Glossary
-- B: Recommended Add-ons
+- B: Firefox Add-ons
 - [C: Test Sites](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-C:-Test-Sites)
