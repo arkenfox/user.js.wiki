@@ -26,6 +26,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
   * Still evaluating. I think it has a memory leak.
 * [Pure URL](https://addons.mozilla.org/en-US/firefox/addon/pure-url/)
 * [Google Privacy](https://addons.mozilla.org/en-US/firefox/addon/google-privacy/)
+  * That may sound like an oxymoron, but people use google search. Still looking for a better global solution.
 * [Quick Java](https://addons.mozilla.org/en-US/firefox/addon/quickjava/)
   * Configurable toggle buttons for JS, Java, Flash, Images and more. Suggest you don't use/enable anything that will conflict, such as the Cookies toggle.
 * [Disable IndexedDB](https://addons.mozilla.org/en-US/firefox/addon/disable-indexeddb/)
