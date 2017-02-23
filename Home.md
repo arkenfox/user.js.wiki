@@ -2,7 +2,7 @@
 - 1.1 Overview
 - 1.2 Backing Up Methods
 - 1.3 Implementation
-- [1.4 Troubleshooting](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Troubleshooting)
+- [1.4 Troubleshooting](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.4:-Troubleshooting)
 
 ### 2. How To:
 - 2.1 Run Concurrent Profiles
