@@ -1,14 +1,14 @@
-### Getting Started
-- Overview
-- Backing Up
-- Implementing
-- Troubleshooting
+### 1. Getting Started
+- 1.1 Overview
+- 1.2 Backing Up Methods
+- 1.3 Implementation
+- 1.4 Troubleshooting
 
-### How To:
-- Run Concurrent Profiles
-- Lock Prefs
+### 2. How To:
+- 2.1 Run Concurrent Profiles
+- 2.2 Lock Prefs
 
-### Appendix
+### 3. Appendix
 - A: Glossary
 - [B: Firefox Add-ons](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-B:-Firefox-Add-ons)
 - [C: Test Sites](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-C:-Test-Sites)
