@@ -14,6 +14,7 @@ If you would like to submit a test page to be added to this list, please post th
 - [5who](http://5who.net/?type=extend)
 - [IP/DNS Leak](https://ipleak.net/)
 - [IP Duh](http://ipduh.com/anonymity-check/)
+- [Do I Leak?](https://www.doileak.com/)
 
 ### 3. Multiple Tests [multi-page]
 - [BrowserSpy.dk](http://browserspy.dk/)
