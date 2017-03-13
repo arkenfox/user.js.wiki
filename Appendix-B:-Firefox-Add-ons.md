@@ -20,6 +20,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 * [No Resource URI Leak](https://addons.mozilla.org/en-US/firefox/addon/no-resource-uri-leak/)
 * [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/)
 * [NoRedirect](https://addons.mozilla.org/en-US/firefox/addon/noredirect/)
+  * Will be disabled by FF53. Use [this](https://addons.mozilla.org/en-US/firefox/addon/noredirect-clone/) patched version, which will last until e10s is enforced
 * *[2] [UAControl](https://addons.mozilla.org/en-US/firefox/addon/uacontrol/)
 * *[2] [User-Agent JS Fixer](https://addons.mozilla.org/en-US/firefox/addon/user-agent-js-fixer/)
 * [Pure URL](https://addons.mozilla.org/en-US/firefox/addon/pure-url/)
