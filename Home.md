@@ -6,7 +6,7 @@
 
 ### 2. How To:
 - 2.1 Run Concurrent Profiles
-- 2.2 Lock Prefs
+- [2.2 Lock Prefs](http://kb.mozillazine.org/Locking_preferences)
 
 ### 3. Appendix
 - A: Glossary
