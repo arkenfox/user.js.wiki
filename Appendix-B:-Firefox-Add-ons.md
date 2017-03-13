@@ -38,10 +38,6 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 NOTE: At the time of publication the following are not e10s compatible:
 Google Privacy, NoRedirect, UAControl, User-Agent JS Fixer
 
-### Still Looking For...
-* e10s compatible UA solution that allows whitelisting and covers JS
-* e10s compatible comprehensible solution that address tracking in URLs
-* e10s compatible popup blocker
-
 ### Don't Bother Recommending These...
 * Ghostery
+* Disconnect
