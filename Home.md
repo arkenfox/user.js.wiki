@@ -4,7 +4,7 @@
 - [1.3 Implementation](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.3-Implementation)
 - [1.4 Troubleshooting](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.4:-Troubleshooting)
 
-### 2. How To:
+### 2. How To
 - 2.1 Run Concurrent Profiles
 - [2.2 Lock Prefs](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.2-Lock-Prefs)
 
