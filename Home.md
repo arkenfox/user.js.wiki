@@ -8,7 +8,13 @@
 - 2.1 Run Concurrent Profiles
 - [2.2 Lock Prefs](http://kb.mozillazine.org/Locking_preferences)
 
-### 3. Appendix
+### 3. Scripts
+- 3.1 Greasemonkey
+- 3.2 NoScript
+- 3.3 uBlock Origin
+- 3.4 uMatrix
+
+### Appendix
 - A: Glossary
 - [B: Firefox Add-ons](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-B:-Firefox-Add-ons)
 - [C: Test Sites](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-C:-Test-Sites)
