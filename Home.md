@@ -9,7 +9,7 @@
 - [2.2 Lock Prefs](http://kb.mozillazine.org/Locking_preferences)
 
 ### 3. Scripts
-- [3.1 Greasemonkey](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-Greasemonkey)
+- [3.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts)
 - 3.2 NoScript
 - [3.3 uBlock Origin](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.3-uBlock-Origin)
 - 3.4 uMatrix
