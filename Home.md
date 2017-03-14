@@ -1,7 +1,7 @@
 ### 1. Getting Started
-- 1.1 Overview
-- 1.2 Backing Up Methods
-- 1.3 Implementation
+- [1.1 Overview](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.1-Overview)
+- [1.2 Backing Up](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.2-Backing-Up)
+- [1.3 Implementation](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.3-Implementation)
 - [1.4 Troubleshooting](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.4:-Troubleshooting)
 
 ### 2. How To:
