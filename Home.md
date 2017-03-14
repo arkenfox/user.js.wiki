@@ -6,7 +6,7 @@
 
 ### 2. How To:
 - 2.1 Run Concurrent Profiles
-- [2.2 Lock Prefs](http://kb.mozillazine.org/Locking_preferences)
+- [2.2 Lock Prefs](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.2-Lock-Prefs)
 
 ### 3. Scripts
 - [3.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts)
