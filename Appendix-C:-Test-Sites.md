@@ -3,64 +3,64 @@ Here is list of various websites in which to test your browser. You should enabl
 If you would like to submit a test page to be added to this list, please post the details [here](https://github.com/ghacksuserjs/ghacks-user.js/issues/6) for consideration, thanks.
 
 ### 1. Fingerprinting
-- [Panopticlick](https://panopticlick.eff.org/) - https*:*//panopticlick.eff.org/
-- [JoDonym](http://ip-check.info/?lang=en) - http*:*//ip-check.info/?lang=en
-- [Am I Unique?](https://amiunique.org/) - https*:*//amiunique.org/
-- [Browserprint](https://browserprint.info/test) - https*:*//browserprint.info/test
-- [Unique Machine](http://www.uniquemachine.org/) - http*:*//www.uniquemachine.org/
+- [Panopticlick](https://panopticlick.eff.org/) - **h**ttps://panopticlick.eff.org/
+- [JoDonym](http://ip-check.info/?lang=en) - **h**ttp://ip-check.info/?lang=en
+- [Am I Unique?](https://amiunique.org/) - **h**ttps://amiunique.org/
+- [Browserprint](https://browserprint.info/test) - **h**ttps://browserprint.info/test
+- [Unique Machine](http://www.uniquemachine.org/) - **h**ttp://www.uniquemachine.org/
 
 ### 2. Multiple Tests [single page]
-- [Whoer](https://whoer.net/) - https*:*//whoer.net/
-- [5who](http://5who.net/?type=extend) - http*:*//5who.net/?type=extend
-- [IP/DNS Leak](https://ipleak.net/) - https*:*//ipleak.net/
-- [IP Duh](http://ipduh.com/anonymity-check/) - http*:*//ipduh.com/anonymity-check/
-- [Do I Leak?](https://www.doileak.com/) - https*:*//www.doileak.com/
+- [Whoer](https://whoer.net/) - **h**ttps://whoer.net/
+- [5who](http://5who.net/?type=extend) - **h**ttp://5who.net/?type=extend
+- [IP/DNS Leak](https://ipleak.net/) - **h**ttps://ipleak.net/
+- [IP Duh](http://ipduh.com/anonymity-check/) - **h**ttp://ipduh.com/anonymity-check/
+- [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
 
 ### 3. Multiple Tests [multi-page]
-- [BrowserSpy.dk](http://browserspy.dk/) - http*:*//browserspy.dk/
-- [BrowserLeaks](https://www.browserleaks.com/) - https*:*//www.browserleaks.com/
-- [HTML Security](https://html5sec.org/) - https*:*//html5sec.org/
-- [PC Flank](http://www.pcflank.com/index.htm) - http*:*//www.pcflank.com/index.htm
+- [BrowserSpy.dk](http://browserspy.dk/) - **h**ttp://browserspy.dk/
+- [BrowserLeaks](https://www.browserleaks.com/) - **h**ttps://www.browserleaks.com/
+- [HTML Security](https://html5sec.org/) - **h**ttps://html5sec.org/
+- [PC Flank](http://www.pcflank.com/index.htm) - **h**ttp://www.pcflank.com/index.htm
 
 ### 4. Encryption / Ciphers / SSL/TLS / Certificates
-- [BadSSL](https://badssl.com/) - https*:*//badssl.com/
-- [DCSec](https://cc.dcsec.uni-hannover.de/) - https*:*//cc.dcsec.uni-hannover.de/
-- [Qualys SSL Labs](https://www.ssllabs.com/ssltest/viewMyClient.html) - https*:*//www.ssllabs.com/ssltest/viewMyClient.html
-- [Fortify](https://www.fortify.net/sslcheck.html) - https*:*//www.fortify.net/sslcheck.html
-- [How's My SSL](https://www.howsmyssl.com/) - https*:*//www.howsmyssl.com/
-- [RC4](https://rc4.io/) - https*:*//rc4.io/
-- [Heartbleed](https://filippo.io/Heartbleed/) - https*:*//filippo.io/Heartbleed/
-- [Freak Attack](https://freakattack.com/clienttest.html) - https*:*//freakattack.com/clienttest.html
-- [Logjam](https://weakdh.org/) - https*:*//weakdh.org/
-- [Symantec](https*:*//cryptoreport.websecurity.symantec.com/checker/views/sslCheck.jsp) - https*:*//cryptoreport.websecurity.symantec.com/checker/views/sslCheck.jsp
+- [BadSSL](https://badssl.com/) - **h**ttps://badssl.com/
+- [DCSec](https://cc.dcsec.uni-hannover.de/) - **h**ttps://cc.dcsec.uni-hannover.de/
+- [Qualys SSL Labs](https://www.ssllabs.com/ssltest/viewMyClient.html) - **h**ttps://www.ssllabs.com/ssltest/viewMyClient.html
+- [Fortify](https://www.fortify.net/sslcheck.html) - **h**ttps://www.fortify.net/sslcheck.html
+- [How's My SSL](https://www.howsmyssl.com/) - **h**ttps://www.howsmyssl.com/
+- [RC4](https://rc4.io/) - **h**ttps://rc4.io/
+- [Heartbleed](https://filippo.io/Heartbleed/) - **h**ttps://filippo.io/Heartbleed/
+- [Freak Attack](https://freakattack.com/clienttest.html) - **h**ttps://freakattack.com/clienttest.html
+- [Logjam](https://weakdh.org/) - **h**ttps://weakdh.org/
+- [Symantec](https*:*//cryptoreport.websecurity.symantec.com/checker/views/sslCheck.jsp) - **h**ttps://cryptoreport.websecurity.symantec.com/checker/views/sslCheck.jsp
 
 ### 5. Mozilla's Safe Browsing, Tracking Protection
-- [Attack](https://itisatrap.org/firefox/its-an-attack.html) - https*:*//itisatrap.org/firefox/its-an-attack.html
-- [Blocked](https://itisatrap.org/firefox/blocked.html) - https*:*//itisatrap.org/firefox/blocked.html
-- [Malware](https://itisatrap.org/firefox/unwanted.html) - https*:*//itisatrap.org/firefox/unwanted.html
-- [Phishing](https://itisatrap.org/firefox/its-a-trap.html) - https*:*//itisatrap.org/firefox/its-a-trap.html
-- [Tracking](https://itisatrap.org/firefox/its-a-tracker.html) - https*:*//itisatrap.org/firefox/its-a-tracker.html
+- [Attack](https://itisatrap.org/firefox/its-an-attack.html) - **h**ttps://itisatrap.org/firefox/its-an-attack.html
+- [Blocked](https://itisatrap.org/firefox/blocked.html) - **h**ttps://itisatrap.org/firefox/blocked.html
+- [Malware](https://itisatrap.org/firefox/unwanted.html) - **h**ttps://itisatrap.org/firefox/unwanted.html
+- [Phishing](https://itisatrap.org/firefox/its-a-trap.html) - **h**ttps://itisatrap.org/firefox/its-a-trap.html
+- [Tracking](https://itisatrap.org/firefox/its-a-tracker.html) - **h**ttps://itisatrap.org/firefox/its-a-tracker.html
 
 ### 6. Other
-- [AudioContext](https://audiofingerprint.openwpm.com/) - https*:*//audiofingerprint.openwpm.com/
-- [1] [Battery](https://pstadler.sh/battery.js/) - https*:*//pstadler.sh/battery.js/
-- [2] [CSS History Leak](http://lcamtuf.coredump.cx/yahh/) - http*:*//lcamtuf.coredump.cx/yahh/
-- [DNS Leak](https://www.dnsleaktest.com/) - https*:*//www.dnsleaktest.com/
-- [DNS Spoofability](https://www.grc.com/dns/dns.htm) - https*:*//www.grc.com/dns/dns.htm
-- [Evercookie](https://samy.pl/evercookie/) - https*:*//samy.pl/evercookie/
-- [Firefox Add-ons](http://thehackerblog.com/addon_scanner/) - http*:*//thehackerblog.com/addon_scanner/
-- [localStorage](http://www.filldisk.com/) - http*:*//www.filldisk.com/
-- [HSTS Supercookie](http://www.radicalresearch.co.uk/lab/hstssupercookies) - http*:*//www.radicalresearch.co.uk/lab/hstssupercookies
-- [HSTS [sniffly]](https://zyan.scripts.mit.edu/sniffly/) - https*:*//zyan.scripts.mit.edu/sniffly/
-- [HTML5](https://www.youtube.com/html5) - https*:*//www.youtube.com/html5
-- [Keyboard Events](https://w3c.github.io/uievents/tools/key-event-viewer.html) - https*:*//w3c.github.io/uievents/tools/key-event-viewer.html
-- [Popup Killer](http://www.kephyr.com/popupkillertest/index.html) - http*:*//www.kephyr.com/popupkillertest/index.html
-- [Popup Test](http://www.popuptest.com/) - http*:*//www.popuptest.com/
-- [Redirects](https://jigsaw.w3.org/HTTP/300/Overview.html) - https*:*//jigsaw.w3.org/HTTP/300/Overview.html
-- [Referer Headers](https://www.darklaunch.com/tools/test-referer) - https*:*//www.darklaunch.com/tools/test-referer
-- [rel=noopener](https://mathiasbynens.github.io/rel-noopener/) - https*:*//mathiasbynens.github.io/rel-noopener/
-- [Resource://URI](https://www.browserleaks.com/firefox) - https*:*//www.browserleaks.com/firefox
-- [WebRTC IP Leak](https://www.privacytools.io/webrtc.html) - https*:*//www.privacytools.io/webrtc.html
+- [AudioContext](https://audiofingerprint.openwpm.com/) - **h**ttps://audiofingerprint.openwpm.com/
+- [1] [Battery](https://pstadler.sh/battery.js/) - **h**ttps://pstadler.sh/battery.js/
+- [2] [CSS History Leak](http://lcamtuf.coredump.cx/yahh/) - **h**ttp://lcamtuf.coredump.cx/yahh/
+- [DNS Leak](https://www.dnsleaktest.com/) - **h**ttps://www.dnsleaktest.com/
+- [DNS Spoofability](https://www.grc.com/dns/dns.htm) - **h**ttps://www.grc.com/dns/dns.htm
+- [Evercookie](https://samy.pl/evercookie/) - **h**ttps://samy.pl/evercookie/
+- [Firefox Add-ons](http://thehackerblog.com/addon_scanner/) - **h**ttp://thehackerblog.com/addon_scanner/
+- [localStorage](http://www.filldisk.com/) - **h**ttp://www.filldisk.com/
+- [HSTS Supercookie](http://www.radicalresearch.co.uk/lab/hstssupercookies) - **h**ttp://www.radicalresearch.co.uk/lab/hstssupercookies
+- [HSTS [sniffly]](https://zyan.scripts.mit.edu/sniffly/) - **h**ttps://zyan.scripts.mit.edu/sniffly/
+- [HTML5](https://www.youtube.com/html5) - **h**ttps://www.youtube.com/html5
+- [Keyboard Events](https://w3c.github.io/uievents/tools/key-event-viewer.html) - **h**ttps://w3c.github.io/uievents/tools/key-event-viewer.html
+- [Popup Killer](http://www.kephyr.com/popupkillertest/index.html) - **h**ttp://www.kephyr.com/popupkillertest/index.html
+- [Popup Test](http://www.popuptest.com/) - **h**ttp://www.popuptest.com/
+- [Redirects](https://jigsaw.w3.org/HTTP/300/Overview.html) - **h**ttps://jigsaw.w3.org/HTTP/300/Overview.html
+- [Referer Headers](https://www.darklaunch.com/tools/test-referer) - **h**ttps://www.darklaunch.com/tools/test-referer
+- [rel=noopener](https://mathiasbynens.github.io/rel-noopener/) - **h**ttps://mathiasbynens.github.io/rel-noopener/
+- [Resource://URI](https://www.browserleaks.com/firefox) - **h**ttps://www.browserleaks.com/firefox
+- [WebRTC IP Leak](https://www.privacytools.io/webrtc.html) - **h**ttps://www.privacytools.io/webrtc.html
 
 [1] Since Firefox 52, the Battery Status API is now chrome/privileged access and is not accessible by web pages.
 
