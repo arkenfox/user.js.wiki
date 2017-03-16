@@ -12,9 +12,11 @@ If you would like to submit a test page to be added to this list, please post th
 ### 2. Multiple Tests [single page]
 - [Whoer](https://whoer.net/) - **h**ttps://whoer.net/
 - [5who](http://5who.net/?type=extend) - **h**ttp://5who.net/?type=extend
+- [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
 - [IP/DNS Leak](https://ipleak.net/) - **h**ttps://ipleak.net/
 - [IP Duh](http://ipduh.com/anonymity-check/) - **h**ttp://ipduh.com/anonymity-check/
-- [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
+- [Zscaler](http://securitypreview.zscaler.com/) - **h**ttp://securitypreview.zscaler.com/
+   * Security overview from phishing & malware & botnet connections, XSS, various exe/virus delivery mechanisms etc
 
 ### 3. Multiple Tests [multi-page]
 - [BrowserSpy.dk](http://browserspy.dk/) - **h**ttp://browserspy.dk/
@@ -61,8 +63,6 @@ If you would like to submit a test page to be added to this list, please post th
 - [rel=noopener](https://mathiasbynens.github.io/rel-noopener/) - **h**ttps://mathiasbynens.github.io/rel-noopener/
 - [Resource://URI](https://www.browserleaks.com/firefox) - **h**ttps://www.browserleaks.com/firefox
 - [WebRTC IP Leak](https://www.privacytools.io/webrtc.html) - **h**ttps://www.privacytools.io/webrtc.html
-- [Zscaler](http://securitypreview.zscaler.com/) - **h**ttp://securitypreview.zscaler.com/
-   * Security overview from phishing & malware & botnet connections, XSS, various exe/virus delivery mechanisms etc 
 
 [1] Since Firefox 52, the Battery Status API is now chrome/privileged access and is not accessible by web pages.
 
