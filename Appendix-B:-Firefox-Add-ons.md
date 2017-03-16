@@ -41,3 +41,4 @@ Google Privacy, NoRedirect, UAControl, User-Agent JS Fixer
 ### Don't Bother Recommending These...
 * Ghostery
 * Disconnect
+* Privacy Badger
