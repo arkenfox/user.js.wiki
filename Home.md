@@ -6,8 +6,7 @@
 
 ### 2. How To
 - [2.1 Multiple Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.1-Multiple-Profiles)
-- 2.2 Concurrent Profiles
-- [2.3 Lock Prefs](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.3-Lock-Prefs)
+- [2.2 Lock Prefs](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.3-Lock-Prefs)
 
 ### 3. Scripts
 - [3.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts)
