@@ -2,14 +2,14 @@ Here is list of various websites in which to test your browser. You should enabl
 
 If you would like to submit a test page to be added to this list, please post the details [here](https://github.com/ghacksuserjs/ghacks-user.js/issues/6) for consideration, thanks.
 
-### 1. Fingerprinting
+### :small_orange_diamond: Fingerprinting
 - [Panopticlick](https://panopticlick.eff.org/) - **h**ttps://panopticlick.eff.org/
 - [JoDonym](http://ip-check.info/?lang=en) - **h**ttp://ip-check.info/?lang=en
 - [Am I Unique?](https://amiunique.org/) - **h**ttps://amiunique.org/
 - [Browserprint](https://browserprint.info/test) - **h**ttps://browserprint.info/test
 - [Unique Machine](http://www.uniquemachine.org/) - **h**ttp://www.uniquemachine.org/
 
-### 2. Multiple Tests [single page]
+### :small_orange_diamond: Multiple Tests [single page]
 - [Whoer](https://whoer.net/) - **h**ttps://whoer.net/
 - [5who](http://5who.net/?type=extend) - **h**ttp://5who.net/?type=extend
 - [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
@@ -18,13 +18,13 @@ If you would like to submit a test page to be added to this list, please post th
 - [Zscaler](http://securitypreview.zscaler.com/) - **h**ttp://securitypreview.zscaler.com/
    * Security overview from phishing & malware & botnet connections, XSS, various exe/virus delivery mechanisms etc
 
-### 3. Multiple Tests [multi-page]
+### :small_orange_diamond: Multiple Tests [multi-page]
 - [BrowserSpy.dk](http://browserspy.dk/) - **h**ttp://browserspy.dk/
 - [BrowserLeaks](https://www.browserleaks.com/) - **h**ttps://www.browserleaks.com/
 - [HTML Security](https://html5sec.org/) - **h**ttps://html5sec.org/
 - [PC Flank](http://www.pcflank.com/index.htm) - **h**ttp://www.pcflank.com/index.htm
 
-### 4. Encryption / Ciphers / SSL/TLS / Certificates
+### :small_orange_diamond: Encryption / Ciphers / SSL/TLS / Certificates
 - [BadSSL](https://badssl.com/) - **h**ttps://badssl.com/
 - [DCSec](https://cc.dcsec.uni-hannover.de/) - **h**ttps://cc.dcsec.uni-hannover.de/
 - [Qualys SSL Labs](https://www.ssllabs.com/ssltest/viewMyClient.html) - **h**ttps://www.ssllabs.com/ssltest/viewMyClient.html
@@ -36,14 +36,14 @@ If you would like to submit a test page to be added to this list, please post th
 - [Logjam](https://weakdh.org/) - **h**ttps://weakdh.org/
 - [Symantec](https://cryptoreport.websecurity.symantec.com/checker/views/sslCheck.jsp) - **h**ttps://cryptoreport.websecurity.symantec.com/checker/views/sslCheck.jsp
 
-### 5. Mozilla's Safe Browsing, Tracking Protection
+### :small_orange_diamond: Mozilla's Safe Browsing, Tracking Protection
 - [Attack](https://itisatrap.org/firefox/its-an-attack.html) - **h**ttps://itisatrap.org/firefox/its-an-attack.html
 - [Blocked](https://itisatrap.org/firefox/blocked.html) - **h**ttps://itisatrap.org/firefox/blocked.html
 - [Malware](https://itisatrap.org/firefox/unwanted.html) - **h**ttps://itisatrap.org/firefox/unwanted.html
 - [Phishing](https://itisatrap.org/firefox/its-a-trap.html) - **h**ttps://itisatrap.org/firefox/its-a-trap.html
 - [Tracking](https://itisatrap.org/firefox/its-a-tracker.html) - **h**ttps://itisatrap.org/firefox/its-a-tracker.html
 
-### 6. Other
+### :small_orange_diamond: Other
 - [AudioContext](https://audiofingerprint.openwpm.com/) - **h**ttps://audiofingerprint.openwpm.com/
 - [1] [Battery](https://pstadler.sh/battery.js/) - **h**ttps://pstadler.sh/battery.js/
 - [2] [CSS History Leak](http://lcamtuf.coredump.cx/yahh/) - **h**ttp://lcamtuf.coredump.cx/yahh/
