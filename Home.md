@@ -6,7 +6,7 @@
 
 ### 2. How To
 - [2.1 Multiple Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.1-Multiple-Profiles)
-- 2.2 Multiple Profiles [Firefox Portable]
+- [2.2 Multiple Profiles [Firefox Portable]](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.2-Multiple-Profiles-%5BFirefox-Portable%5D)
 - 2.3 Concurrent Profiles
 - [2.4 Lock Prefs](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.4-Lock-Prefs)
 
