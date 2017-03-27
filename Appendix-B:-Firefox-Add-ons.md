@@ -6,7 +6,7 @@ Add-ons can be more powerful than a preference, such as offering whitelists/blac
 
 If you would like to submit a privacy or security related add-on to be added to this list, please post the details [here](https://github.com/ghacksuserjs/ghacks-user.js/issues/12) for consideration, thanks.
 
-### Recommended Add-ons
+### :small_orange_diamond: Recommended Add-ons
 These are all, where applicable, best configured to `deny-all` and whitelist.
 
 * [NoScript](https://addons.mozilla.org/en-US/firefox/addon/noscript/)
@@ -38,7 +38,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 NOTE: At the time of publication the following are not e10s compatible:
 Google Privacy, NoRedirect, UAControl, User-Agent JS Fixer
 
-### Don't Bother Recommending These...
+### :small_orange_diamond: Don't Bother Recommending These...
 * Ghostery
 * Disconnect
 * Privacy Badger
