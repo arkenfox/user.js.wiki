@@ -1,22 +1,22 @@
-### 1. Getting Started
+### :small_orange_diamond: Getting Started
 - [1.1 Overview](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.1-Overview)
 - [1.2 Backing Up](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.2-Backing-Up)
 - [1.3 Implementation](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.3-Implementation)
 - [1.4 Troubleshooting](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.4:-Troubleshooting)
 
-### 2. How To
+### :small_orange_diamond: How To
 - [2.1 Multiple Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.1-Multiple-Profiles)
 - [2.2 Multiple Profiles [Firefox Portable]](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.2-Multiple-Profiles-%5BFirefox-Portable%5D)
 - [2.3 Concurrent Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.3-Concurrent-Profiles)
 - [2.4 Lock Prefs](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.4-Lock-Prefs)
 
-### 3. Scripts
+### :small_orange_diamond: Scripts
 - [3.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts)
 - 3.2 NoScript
 - [3.3 uBlock Origin](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.3-uBlock-Origin)
 - 3.4 uMatrix
 
-### Appendix
+### :small_orange_diamond: Appendix
 - [A: Glossary](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-A:-Glossary)
 - [B: Firefox Add-ons](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-B:-Firefox-Add-ons)
 - [C: Test Sites](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-C:-Test-Sites)
