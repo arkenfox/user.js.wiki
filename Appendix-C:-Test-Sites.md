@@ -8,7 +8,8 @@ If you would like to submit a test page to be added to this list, please post th
 - [Am I Unique?](https://amiunique.org/) - **h**ttps://amiunique.org/
 - [Browserprint](https://browserprint.info/test) - **h**ttps://browserprint.info/test
 - [Unique Machine](http://www.uniquemachine.org/) - **h**ttp://www.uniquemachine.org/
-
+- [Inria](https://extensions.inrialpes.fr/) - **h**ttps://extensions.inrialpes.fr/
+   * requires 3rd party cookies to work
 ### :small_orange_diamond: Multiple Tests [single page]
 - [Whoer](https://whoer.net/) - **h**ttps://whoer.net/
 - [5who](http://5who.net/?type=extend) - **h**ttp://5who.net/?type=extend
