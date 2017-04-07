@@ -13,8 +13,8 @@ If you would like to submit a resource link to be added to this list, please pos
 * [Mozilla Developer Network](https://developer.mozilla.org/en-US/) - **h**ttps://developer.mozilla.org/en-US/
    * [Firefox Docs](https://developer.mozilla.org/en-US/Firefox) - **h**ttps://developer.mozilla.org/en-US/Firefox
    * [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) - **h**ttps://developer.mozilla.org/en-US/docs/Web/API
-* [Mozilla Security Advisories](https://blog.mozilla.org/security/) - **h**ttps://blog.mozilla.org/security/
-* [Mozilla Security Blog](https://www.mozilla.org/en-US/security/advisories/) - **h**ttps://www.mozilla.org/en-US/security/advisories/
+* [Mozilla Security Advisories](https://www.mozilla.org/en-US/security/advisories/) - **h**ttps://www.mozilla.org/en-US/security/advisories/
+* [Mozilla Security Blog](https://blog.mozilla.org/security/) - **h**ttps://blog.mozilla.org/security/
 * [Tor Uplift Project](https://wiki.mozilla.org/Security/Tor_Uplift/Tracking) - **h**ttps://wiki.mozilla.org/Security/Tor_Uplift/Tracking
 
 ### :small_orange_diamond: TOR
