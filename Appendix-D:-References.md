@@ -1,1 +1,33 @@
-placeholder
+If you would like to submit a resource link to be added to this list, please post the details [here](https://github.com/ghacksuserjs/ghacks-user.js/issues/65) for consideration, thanks.
+
+### :small_orange_diamond: Mozilla
+
+* [Bugzilla](https://bugzilla.mozilla.org/describecomponents.cgi?product=Firefox) - **h**ttps://bugzilla.mozilla.org/describecomponents.cgi?product=Firefox
+* [DXR](https://dxr.mozilla.org/mozilla-central/source/) - **h**ttps://dxr.mozilla.org/mozilla-central/source/
+* Firefox "about:" URLs: `about:about`
+* [Firefox Site Compatibility](https://www.fxsitecompat.com/en-CA/) - **h**ttps://www.fxsitecompat.com/en-CA/
+   * [Documents](https://www.fxsitecompat.com/en-CA/docs/) - **h**ttps://www.fxsitecompat.com/en-CA/docs/
+* [Firefox Release Notes](https://www.mozilla.org/en-US/firefox/releases/) - **h**ttps://www.mozilla.org/en-US/firefox/releases/
+   * [Developer Release Notes](https://developer.mozilla.org/en-US/Firefox/Releases) - **h**ttps://developer.mozilla.org/en-US/Firefox/Releases
+* [Firefox Release Schedule](https://wiki.mozilla.org/RapidRelease/Calendar) - **h**ttps://wiki.mozilla.org/RapidRelease/Calendar
+* [Mozilla Developer Network](https://developer.mozilla.org/en-US/) - **h**ttps://developer.mozilla.org/en-US/
+   * [Firefox Docs](https://developer.mozilla.org/en-US/Firefox) - **h**ttps://developer.mozilla.org/en-US/Firefox
+   * [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) - **h**ttps://developer.mozilla.org/en-US/docs/Web/API
+* [Mozilla Security Advisories](https://blog.mozilla.org/security/) - **h**ttps://blog.mozilla.org/security/
+* [Mozilla Security Blog](https://blog.mozilla.org/security/) - **h**ttps://blog.mozilla.org/security/
+* [Tor Uplift Project](https://wiki.mozilla.org/Security/Tor_Uplift/Tracking) - **h**ttps://wiki.mozilla.org/Security/Tor_Uplift/Tracking
+
+### :small_orange_diamond: TOR
+
+* [The Tor Blog (TBB)](https://blog.torproject.org/category/tags/tbb) - **h**ttps://blog.torproject.org/category/tags/tbb
+* [Tor Browser Tickets](https://trac.torproject.org/projects/tor/report/38) - **h**ttps://trac.torproject.org/projects/tor/report/38
+   * [Fingerprinting](https://trac.torproject.org/projects/tor/query?keywords=~tbb-fingerprinting) - **h**ttps://trac.torproject.org/projects/tor/query?keywords=~tbb-fingerprinting
+* [The Design and Implementation of the Tor Browser](https://www.torproject.org/projects/torbrowser/design/) - **h**ttps://www.torproject.org/projects/torbrowser/design/
+
+### :small_orange_diamond: Other
+
+* CVEs (Common Vulnerabilities and Exposures)
+   * [mitre.org](https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=firefox) - **h**ttps://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=firefox
+   * [cvddetails.com](https://www.cvedetails.com/vulnerability-list/vendor_id-452/product_id-3264/Mozilla-Firefox.html) - **h**ttps://www.cvedetails.com/vulnerability-list/vendor_id-452/product_id-3264/Mozilla-Firefox.html
+* [Portable Firefox](http://portableapps.com/apps/internet/firefox_portable) - **h**ttp://portableapps.com/apps/internet/firefox_portable
+  * [Stable Releases](http://sourceforge.net/projects/portableapps/files/Mozilla%20Firefox%2C%20Portable%20Ed./) - **h**ttp://sourceforge.net/projects/portableapps/files/Mozilla%20Firefox%2C%20Portable%20Ed./
