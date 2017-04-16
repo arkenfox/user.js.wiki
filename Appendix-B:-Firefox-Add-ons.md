@@ -36,10 +36,17 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
   * Configurable toggle buttons for JS, ~~Java~~, Flash, images and more. Suggest you don't use/enable anything that will conflict, such as the Cookies toggle.
 * :pushpin: :triangular_flag_on_post: [Smart Referer](https://addons.mozilla.org/en-US/firefox/addon/smart-referer/)
   * [WebExtension](https://github.com/meh/smart-referer/tree/wext) under development
-* [SSleuth](https://addons.mozilla.org/en-US/firefox/addon/ssleuth/) | [GitHub](https://github.com/sibiantony/ssleuth)
-   * Visual urlbar color/rating and one-click information on ciphers, PFS, SSL/TLS and CAs
 
 <sup>1</sup> Don't use multiple cookie add-ons
+
+### :small_orange_diamond: Recommended Add-ons [Tools]
+
+These add-ons will not mask or alter any data sent or received, but may be useful depending on your needs
+
+* [SSleuth](https://addons.mozilla.org/en-US/firefox/addon/ssleuth/) | [GitHub](https://github.com/sibiantony/ssleuth)
+   * Visual urlbar color/rating and one-click information on ciphers, PFS, SSL/TLS and CAs
+* [SSLPersonas](https://addons.mozilla.org/firefox/addon/sslpersonas/) | [GitHub](https://github.com/SSLPersonas/SSLPersonas) | [Website](https://sslpersonas.tobitobi.de/)
+   * An alternative to SSleuth, changes Firefox's (lightweight) theme according to the security status of the currently opened web site
 
 ### :small_orange_diamond: Don't Bother Recommending These...
 * :white_check_mark: Ghostery
