@@ -23,7 +23,7 @@ If you would like to submit a test page to be added to this list, please post th
 - [BrowserSpy.dk](http://browserspy.dk/) - **h**ttp://browserspy.dk/
 - [BrowserLeaks](https://www.browserleaks.com/) - **h**ttps://www.browserleaks.com/
 - [HTML Security](https://html5sec.org/) - **h**ttps://html5sec.org/
-- [PC Flank](http://www.pcflank.com/index.htm) - **h**ttp://www.pcflank.com/index.htm
+- ~~[PC Flank](http://www.pcflank.com/index.htm) - **h**ttp://www.pcflank.com/index.htm~~
 
 ### :small_orange_diamond: Encryption / Ciphers / SSL/TLS / Certificates
 - [BadSSL](https://badssl.com/) - **h**ttps://badssl.com/
