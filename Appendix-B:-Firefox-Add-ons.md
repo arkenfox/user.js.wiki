@@ -47,6 +47,7 @@ These add-ons will not mask or alter any data sent or received, but may be usefu
    * Visual urlbar color/rating and one-click information on ciphers, PFS, SSL/TLS and CAs
 * [SSLPersonas](https://addons.mozilla.org/firefox/addon/sslpersonas/) | [GitHub](https://github.com/SSLPersonas/SSLPersonas) | [Website](https://sslpersonas.tobitobi.de/)
    * An alternative to SSleuth, changes Firefox's (lightweight) theme according to the security status of the currently opened web site
+* [Live HTTP Headers](https://addons.mozilla.org/firefox/addon/live-http-headers-clone/)
 
 ### :small_orange_diamond: Don't Bother Recommending These...
 * :white_check_mark: Ghostery
