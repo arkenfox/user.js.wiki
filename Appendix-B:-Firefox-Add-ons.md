@@ -9,7 +9,8 @@ If you would like to submit a privacy or security related add-on (it *must* be e
 Legend:
 * :pushpin: Not e10s compatible
 * :triangular_flag_on_post: missing `multiprocessCompatible` flag
-  * this means it will be disabled by FF53+ 
+  * this means it ~~will be disabled by FF53+~~
+      * update: this enforced disabling has been postponed, but it will happen 
 * :white_check_mark: WebExtension
 
 ### :small_orange_diamond: Recommended Add-ons
