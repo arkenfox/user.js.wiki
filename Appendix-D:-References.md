@@ -5,11 +5,12 @@ If you would like to submit a resource link to be added to this list, please pos
 * [Bugzilla](https://bugzilla.mozilla.org/describecomponents.cgi?product=Firefox) - **h**ttps://bugzilla.mozilla.org/describecomponents.cgi?product=Firefox
 * [DXR](https://dxr.mozilla.org/mozilla-central/source/) - **h**ttps://dxr.mozilla.org/mozilla-central/source/
 * Firefox "about:" URLs: `about:about`
-* [Firefox Site Compatibility](https://www.fxsitecompat.com/en-CA/) - **h**ttps://www.fxsitecompat.com/en-CA/
-   * [Documents](https://www.fxsitecompat.com/en-CA/docs/) - **h**ttps://www.fxsitecompat.com/en-CA/docs/
+* [Firefox Hardware Report](https://metrics.mozilla.com/firefox-hardware-report/) - **h**ttps://metrics.mozilla.com/firefox-hardware-report/
 * [Firefox Release Notes](https://www.mozilla.org/en-US/firefox/releases/) - **h**ttps://www.mozilla.org/en-US/firefox/releases/
    * [Developer Release Notes](https://developer.mozilla.org/en-US/Firefox/Releases) - **h**ttps://developer.mozilla.org/en-US/Firefox/Releases
 * [Firefox Release Schedule](https://wiki.mozilla.org/RapidRelease/Calendar) - **h**ttps://wiki.mozilla.org/RapidRelease/Calendar
+* [Firefox Site Compatibility](https://www.fxsitecompat.com/en-CA/) - **h**ttps://www.fxsitecompat.com/en-CA/
+   * [Documents](https://www.fxsitecompat.com/en-CA/docs/) - **h**ttps://www.fxsitecompat.com/en-CA/docs/
 * [Mozilla Developer Network](https://developer.mozilla.org/en-US/) - **h**ttps://developer.mozilla.org/en-US/
    * [Firefox Docs](https://developer.mozilla.org/en-US/Firefox) - **h**ttps://developer.mozilla.org/en-US/Firefox
    * [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) - **h**ttps://developer.mozilla.org/en-US/docs/Web/API
