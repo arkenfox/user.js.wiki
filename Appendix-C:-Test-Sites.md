@@ -7,6 +7,7 @@ If you would like to submit a test page to be added to this list, please post th
 - [JoDonym](http://ip-check.info/?lang=en) - **h**ttp://ip-check.info/?lang=en
 - [Am I Unique?](https://amiunique.org/) - **h**ttps://amiunique.org/
 - [Browserprint](https://browserprint.info/test) - **h**ttps://browserprint.info/test
+   * [GitHub](https://github.com/qqTYXn7/browserprint) - **h**ttps://github.com/qqTYXn7/browserprint
 - [Unique Machine](http://www.uniquemachine.org/) - **h**ttp://www.uniquemachine.org/
 - [Inria](https://extensions.inrialpes.fr/) - **h**ttps://extensions.inrialpes.fr/
    * requires 3rd party cookies to work
