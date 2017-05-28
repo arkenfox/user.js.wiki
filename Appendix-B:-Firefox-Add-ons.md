@@ -34,7 +34,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 * [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) | [GitHub](https://github.com/greasemonkey/greasemonkey)
   * Allows you to run [User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts) which can do neat things
 * [Pure URL](https://addons.mozilla.org/firefox/addon/pure-url/)
-* [Quick Java](https://addons.mozilla.org/firefox/addon/quickjava/)
+* [QuickJava](https://addons.mozilla.org/firefox/addon/quickjava/)
   * Configurable toggle buttons for JS, ~~Java~~, Flash, images and more. Suggest you don't use/enable anything that will conflict, such as the Cookies toggle.
 * :pushpin: :triangular_flag_on_post: [Smart Referer](https://addons.mozilla.org/firefox/addon/smart-referer/)
   * [WebExtension](https://github.com/meh/smart-referer/tree/wext) under development
