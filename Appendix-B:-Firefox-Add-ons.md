@@ -29,7 +29,6 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 * [No Resource URI Leak](https://addons.mozilla.org/firefox/addon/no-resource-uri-leak/)
   * note: [issue #89](https://github.com/ghacksuserjs/ghacks-user.js/issues/89) on using one of the off-by-default options in FF53+
 * :pushpin: :triangular_flag_on_post: [NoRedirect](https://addons.mozilla.org/firefox/addon/noredirect/)
-  * Use [this](https://addons.mozilla.org/firefox/addon/noredirect-clone/) patched version, which will last until e10s is enforced
 * [Decentraleyes](https://addons.mozilla.org/firefox/addon/decentraleyes/) | [GitHub](https://github.com/Synzvato/decentraleyes)
 * [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) | [GitHub](https://github.com/greasemonkey/greasemonkey)
   * Allows you to run [User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts) which can do neat things
