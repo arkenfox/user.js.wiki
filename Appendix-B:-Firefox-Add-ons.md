@@ -13,6 +13,10 @@ Legend:
       * update: this enforced disabling has been postponed, but it will happen 
 * :white_check_mark: WebExtension
 
+### :small_orange_diamond: Recommended Web Extensions
+
+* [Link Cleaner](https://addons.mozilla.org/firefox/addon/link-cleaner/) | [GitHub](https://github.com/idlewan/link_cleaner)
+
 ### :small_orange_diamond: Recommended Add-ons
 These are all, where applicable, best configured to `deny-all` and whitelist.
 
