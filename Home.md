@@ -16,6 +16,7 @@
 - [3.3 uBlock Origin](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.3-uBlock-Origin)
 - 3.4 uMatrix
 - [3.5 Request Control](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.5-Request-Control)
+- [3.6 Redirector](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.6-Redirector)
 
 ### :small_orange_diamond: Appendix
 - [A: Glossary](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-A:-Glossary)
