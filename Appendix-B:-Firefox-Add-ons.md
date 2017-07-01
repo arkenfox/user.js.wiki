@@ -17,6 +17,8 @@ Legend:
 
 ### :small_orange_diamond: Recommended Web Extensions
 
+* [Cookie AutoDelete](https://addons.mozilla.org/en-US/firefox/addon/cookie-autodelete/) | [GitHub](https://github.com/mrdokenny/Cookie-AutoDelete)
+   * Note: can't clear Local Storage yet due to API limitations
 * [Link Cleaner](https://addons.mozilla.org/firefox/addon/link-cleaner/) | [GitHub](https://github.com/idlewan/link_cleaner)
   * not intended to "clean urls" in content, it is designed to clean/redirect urls you load, eg strip `utm_*` parameters on all domains
 * [Request Control](https://addons.mozilla.org/firefox/addon/requestcontrol/) | [GitHub](https://github.com/tumpio/requestcontrol)
