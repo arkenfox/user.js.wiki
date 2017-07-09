@@ -11,6 +11,7 @@ If you would like to submit a resource link to be added to this list, please pos
 * [Firefox Release Schedule](https://wiki.mozilla.org/RapidRelease/Calendar) - **h**ttps://wiki.mozilla.org/RapidRelease/Calendar
 * [Firefox Site Compatibility](https://www.fxsitecompat.com/en-CA/) - **h**ttps://www.fxsitecompat.com/en-CA/
    * [Documents](https://www.fxsitecompat.com/en-CA/docs/) - **h**ttps://www.fxsitecompat.com/en-CA/docs/
+* [Firefox Telemetry Dashboards](https://telemetry.mozilla.org/) - **h**ttps://telemetry.mozilla.org/
 * [Mozilla Developer Network](https://developer.mozilla.org/en-US/) - **h**ttps://developer.mozilla.org/en-US/
    * [Firefox Docs](https://developer.mozilla.org/en-US/Firefox) - **h**ttps://developer.mozilla.org/en-US/Firefox
    * [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) - **h**ttps://developer.mozilla.org/en-US/docs/Web/API
