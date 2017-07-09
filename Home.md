@@ -2,7 +2,8 @@
 - [1.1 Overview](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.1-Overview)
 - [1.2 Backing Up](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.2-Backing-Up)
 - [1.3 Implementation](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.3-Implementation)
-- [1.4 Troubleshooting](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.4:-Troubleshooting)
+- [1.4 Troubleshooting](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.4-Troubleshooting)
+- [1.5 Keeping Up To Date](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.5-Keeping-Up-To-Date)
 
 ### :small_orange_diamond: How To
 - [2.1 Multiple Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.1-Multiple-Profiles)
