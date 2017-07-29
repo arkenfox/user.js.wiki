@@ -25,7 +25,8 @@ Legend:
    * Examples of [Filter Rules](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.5-Request-Control)
 * [Redirector](https://addons.mozilla.org/firefox/addon/redirector/) | [GitHub](https://github.com/einaregilsson/Redirector)
   * Examples of [Redirects](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.6-Redirector)
-* [eCleaner (Forget Button)](https://addons.mozilla.org/firefox/addon/ecleaner-forget-button/) | [GitHub](https://github.com/andy-portmen/ecleaner/)
+* ~~[eCleaner (Forget Button)](https://addons.mozilla.org/firefox/addon/ecleaner-forget-button/) | [GitHub](https://github.com/andy-portmen/ecleaner/)~~
+   * ~~Requires cookies in order to access local dom storage where it keeps its settings/preferences. Without this the whole extension fails.~~ Awaiting developer to make changes to use more robust error handling and to store settings in an extensions.* pref
 
 ### :small_orange_diamond: Recommended Add-ons
 These are all, where applicable, best configured to `deny-all` and whitelist.
