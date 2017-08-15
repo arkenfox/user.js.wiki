@@ -15,9 +15,10 @@ Legend:
 
 * [Cookie AutoDelete](https://addons.mozilla.org/en-US/firefox/addon/cookie-autodelete/) | [GitHub](https://github.com/mrdokenny/Cookie-AutoDelete)
    * Tickets
-      * [1355576](https://bugzilla.mozilla.org/show_bug.cgi?id=1355576) no control over Local Storage - BUG RESOLVED FIXED
-      * [1381197](https://bugzilla.mozilla.org/show_bug.cgi?id=1381197) no control with FPI cookies | [Github Issue](https://github.com/mrdokenny/Cookie-AutoDelete/issues/75)
-      * [1362834](https://bugzilla.mozilla.org/show_bug.cgi?id=1362834) no control with internal cookies
+      * [1355576](https://bugzilla.mozilla.org/show_bug.cgi?id=1355576) localStorage [BUG RESOLVED FIXED]
+      * [1388428](https://bugzilla.mozilla.org/show_bug.cgi?id=1388428) localStorage by host
+      * [1381197](https://bugzilla.mozilla.org/show_bug.cgi?id=1381197) FPI cookies | [Github Issue](https://github.com/mrdokenny/Cookie-AutoDelete/issues/75)
+      * [1362834](https://bugzilla.mozilla.org/show_bug.cgi?id=1362834) internal cookies
 * [Link Cleaner](https://addons.mozilla.org/firefox/addon/link-cleaner/) | [GitHub](https://github.com/idlewan/link_cleaner)
   * not intended to "clean urls" in content, it is designed to clean/redirect urls you load, eg strip `utm_*` parameters on all domains
 * [Request Control](https://addons.mozilla.org/firefox/addon/requestcontrol/) | [GitHub](https://github.com/tumpio/requestcontrol)
@@ -45,7 +46,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 * :broken_heart: [No Resource URI Leak (clone)](https://raw.githubusercontent.com/earthlng/testpages/master/no_resource_uri_leak-1.1.1-an%2Bfx%2Bsm%2Btb.xpi) - see [#191](https://github.com/ghacksuserjs/ghacks-user.js/issues/191) | original [here](https://addons.mozilla.org/firefox/addon/no-resource-uri-leak/) | [Cannot be ported to WE](https://addons.mozilla.org/firefox/addon/no-resource-uri-leak/reviews/860958/)
   * note: FF53+ [issue #89](https://github.com/ghacksuserjs/ghacks-user.js/issues/89), FF55+ [stopped working](https://notabug.org/desktopd/no-resource-uri-leak/issues/14), FF57+ cannot be ported but see [863246](https://bugzilla.mozilla.org/show_bug.cgi?id=863246)
 * :broken_heart: [No Redirect (Clone)](https://raw.githubusercontent.com/earthlng/testpages/master/noredirect_clone-1.3.2.13.1-fx%2Bsm.xpi) - see [#191](https://github.com/ghacksuserjs/ghacks-user.js/issues/191) | original [here](https://addons.mozilla.org/firefox/addon/noredirect/)
-* :broken_heart: [Cookie Controller](https://addons.mozilla.org/firefox/addon/cookie-controller/) <sup>1</sup> | [Web Extension](http://forums.mozillazine.org/viewtopic.php?p=14752435&sid=d2aab789f2ab81917c1c9eb46236e940#p14752435) & [1356277](https://bugzilla.mozilla.org/show_bug.cgi?id=1356277), [1329745](https://bugzilla.mozilla.org/show_bug.cgi?id=1329745), [1333050](https://bugzilla.mozilla.org/show_bug.cgi?id=1333050), [1340511](https://bugzilla.mozilla.org/show_bug.cgi?id=1340511)
+* :broken_heart: [Cookie Controller](https://addons.mozilla.org/firefox/addon/cookie-controller/) <sup>1</sup> | [Web Extension](http://forums.mozillazine.org/viewtopic.php?p=14752435&sid=d2aab789f2ab81917c1c9eb46236e940#p14752435)
 * :broken_heart: [Self-Destructing Cookies](https://addons.mozilla.org/firefox/addon/self-destructing-cookies/) <sup>1</sup> | [Web Extension](https://gist.github.com/ssokolow/2fb8debc7dfdbf1d9a0da90284f5d73a#sdc1)
    * NOTE: not e10s and missing `multiprocessCompatible` flag
 
