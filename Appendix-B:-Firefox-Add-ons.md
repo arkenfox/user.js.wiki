@@ -12,7 +12,10 @@ Legend:
 - :broken_heart: Web Extension nah
 
 ### :small_orange_diamond: Recommended Web Extensions
+These are all, where applicable, best configured to `deny-all` and whitelist.
 
+* [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin/) | [GitHub](https://github.com/gorhill/uBlock)
+  * Essential if you are not using Mozilla's Tracking Protection and Safe Browsing
 * [Cookie AutoDelete](https://addons.mozilla.org/en-US/firefox/addon/cookie-autodelete/) | [GitHub](https://github.com/mrdokenny/Cookie-AutoDelete)
    * Tickets
       * [1355576](https://bugzilla.mozilla.org/show_bug.cgi?id=1355576) localStorage [BUG RESOLVED FIXED]
@@ -28,10 +31,7 @@ Legend:
 * [Smart Referer](https://addons.mozilla.org/firefox/addon/smart-referer/) | [GitHub](https://github.com/meh/smart-referer) | [Web Extension Info](https://github.com/meh/smart-referer/tree/master/webextension)
 
 ### :small_orange_diamond: Recommended Add-ons
-These are all, where applicable, best configured to `deny-all` and whitelist.
 
-* :green_heart: [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin/) | [GitHub](https://github.com/gorhill/uBlock)
-  * Essential if you are not using Mozilla's Tracking Protection and Safe Browsing
 * :green_heart: [uMatrix](https://addons.mozilla.org/firefox/addon/umatrix/) | [GitHub](https://github.com/gorhill/uMatrix)
 * :green_heart: [NoScript](https://addons.mozilla.org/firefox/addon/noscript/)
 * :green_heart: [Decentraleyes](https://addons.mozilla.org/firefox/addon/decentraleyes/) | [GitHub](https://github.com/Synzvato/decentraleyes) | [Web Extension](https://github.com/Synzvato/decentraleyes/tree/experimental)
