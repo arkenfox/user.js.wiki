@@ -11,6 +11,7 @@ If you would like to submit a resource link to be added to this list, please pos
 * [Firefox Release Schedule](https://wiki.mozilla.org/RapidRelease/Calendar) - **h**ttps://wiki.mozilla.org/RapidRelease/Calendar
 * [Firefox Site Compatibility](https://www.fxsitecompat.com/en-CA/) - **h**ttps://www.fxsitecompat.com/en-CA/
    * [Documents](https://www.fxsitecompat.com/en-CA/docs/) - **h**ttps://www.fxsitecompat.com/en-CA/docs/
+   * [RSS Feed](https://www.fxsitecompat.com/en-CA/index.xml) - **h**ttps://www.fxsitecompat.com/en-CA/index.xml
 * [Firefox Telemetry Dashboards](https://telemetry.mozilla.org/) - **h**ttps://telemetry.mozilla.org/
 * [Mozilla Developer Network](https://developer.mozilla.org/en-US/) - **h**ttps://developer.mozilla.org/en-US/
    * [Firefox Docs](https://developer.mozilla.org/en-US/Firefox) - **h**ttps://developer.mozilla.org/en-US/Firefox
@@ -33,7 +34,5 @@ If you would like to submit a resource link to be added to this list, please pos
 * CVEs (Common Vulnerabilities and Exposures)
    * [mitre.org](https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=firefox) - **h**ttps://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=firefox
    * [cvddetails.com](https://www.cvedetails.com/vulnerability-list/vendor_id-452/product_id-3264/Mozilla-Firefox.html) - **h**ttps://www.cvedetails.com/vulnerability-list/vendor_id-452/product_id-3264/Mozilla-Firefox.html
-* [Firefox Site Compatibility](https://www.fxsitecompat.com/en-CA/) - **h**ttps://www.fxsitecompat.com/en-CA/
-   * Community-driven Web developer engagement initiative focused on the backward compatibility and regressions in Firefox
 * [Portable Firefox](https://portableapps.com/apps/internet/firefox_portable) - **h**ttps://portableapps.com/apps/internet/firefox_portable
   * [Stable/ESR Releases](https://sourceforge.net/projects/portableapps/files/Mozilla%20Firefox%2C%20Portable%20Ed./) - **h**ttps://sourceforge.net/projects/portableapps/files/Mozilla%20Firefox%2C%20Portable%20Ed./
