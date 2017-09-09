@@ -6,17 +6,17 @@ If you would like to submit a resource link to be added to this list, please pos
 * [DXR](https://dxr.mozilla.org/mozilla-central/source/) - **h**ttps://dxr.mozilla.org/mozilla-central/source/
 * Firefox "about:" URLs: `about:about`
 * [Firefox Hardware Report](https://hardware.metrics.mozilla.com/) - **h**ttps://hardware.metrics.mozilla.com/
-* [Firefox Release Notes](https://www.mozilla.org/en-US/firefox/releases/) - **h**ttps://www.mozilla.org/en-US/firefox/releases/
-   * [Developer Release Notes](https://developer.mozilla.org/en-US/Firefox/Releases) - **h**ttps://developer.mozilla.org/en-US/Firefox/Releases
+* [Firefox Release Notes](https://www.mozilla.org/firefox/releases/) - **h**ttps://www.mozilla.org/firefox/releases/
+   * [Developer Release Notes](https://developer.mozilla.org/Firefox/Releases) - **h**ttps://developer.mozilla.org/Firefox/Releases
 * [Firefox Release Schedule](https://wiki.mozilla.org/RapidRelease/Calendar) - **h**ttps://wiki.mozilla.org/RapidRelease/Calendar
 * [Firefox Site Compatibility](https://www.fxsitecompat.com/en-CA/) - **h**ttps://www.fxsitecompat.com/en-CA/
    * [Documents](https://www.fxsitecompat.com/en-CA/docs/) - **h**ttps://www.fxsitecompat.com/en-CA/docs/
    * [RSS Feed](https://www.fxsitecompat.com/en-CA/index.xml) - **h**ttps://www.fxsitecompat.com/en-CA/index.xml
 * [Firefox Telemetry Dashboards](https://telemetry.mozilla.org/) - **h**ttps://telemetry.mozilla.org/
-* [Mozilla Developer Network](https://developer.mozilla.org/en-US/) - **h**ttps://developer.mozilla.org/en-US/
-   * [Firefox Docs](https://developer.mozilla.org/en-US/Firefox) - **h**ttps://developer.mozilla.org/en-US/Firefox
-   * [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) - **h**ttps://developer.mozilla.org/en-US/docs/Web/API
-* [Mozilla Security Advisories](https://www.mozilla.org/en-US/security/advisories/) - **h**ttps://www.mozilla.org/en-US/security/advisories/
+* [Mozilla Developer Network](https://developer.mozilla.org/) - **h**ttps://developer.mozilla.org/
+   * [Firefox Docs](https://developer.mozilla.org/Firefox) - **h**ttps://developer.mozilla.org/Firefox
+   * [Web APIs](https://developer.mozilla.org/docs/Web/API) - **h**ttps://developer.mozilla.org/docs/Web/API
+* [Mozilla Security Advisories](https://www.mozilla.org/security/advisories/) - **h**ttps://www.mozilla.org/security/advisories/
 * [Mozilla Security Blog](https://blog.mozilla.org/security/) - **h**ttps://blog.mozilla.org/security/
 * [Mozilla Source Tree Docs](https://firefox-source-docs.mozilla.org/) - **h**ttps://firefox-source-docs.mozilla.org/
 * [Mozilla Web Security Developer Guideline](https://github.com/mozilla/infosec.mozilla.org/blob/master/docs/guidelines/web_security.md) - **h**ttps://github.com/mozilla/infosec.mozilla.org/blob/master/docs/guidelines/web_security.md
