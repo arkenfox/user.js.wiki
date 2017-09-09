@@ -25,6 +25,6 @@
 
 ### :small_orange_diamond: Appendix
 - [A: Glossary](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-A:-Glossary)
-- [B: Firefox Add-ons](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-B:-Firefox-Add-ons)
+- [B: Extensions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-B:-Extensions)
 - [C: Test Sites](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-C:-Test-Sites)
 - [D: References](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-D:-References)
