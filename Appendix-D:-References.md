@@ -18,6 +18,7 @@ If you would like to submit a resource link to be added to this list, please pos
    * [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) - **h**ttps://developer.mozilla.org/en-US/docs/Web/API
 * [Mozilla Security Advisories](https://www.mozilla.org/en-US/security/advisories/) - **h**ttps://www.mozilla.org/en-US/security/advisories/
 * [Mozilla Security Blog](https://blog.mozilla.org/security/) - **h**ttps://blog.mozilla.org/security/
+* [Mozilla Source Tree Docs](https://firefox-source-docs.mozilla.org/) - **h**ttps://firefox-source-docs.mozilla.org/
 * [Mozilla Web Security Developer Guideline](https://github.com/mozilla/infosec.mozilla.org/blob/master/docs/guidelines/web_security.md) - **h**ttps://github.com/mozilla/infosec.mozilla.org/blob/master/docs/guidelines/web_security.md
 * [Tor Uplift Project](https://wiki.mozilla.org/Security/Tor_Uplift/Tracking) - **h**ttps://wiki.mozilla.org/Security/Tor_Uplift/Tracking
 
