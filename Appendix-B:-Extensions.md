@@ -20,7 +20,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
    * Tickets
       * [1355576](https://bugzilla.mozilla.org/show_bug.cgi?id=1355576) localStorage [BUG RESOLVED FIXED]
       * [1388428](https://bugzilla.mozilla.org/show_bug.cgi?id=1388428) localStorage by host
-      * [1381197](https://bugzilla.mozilla.org/show_bug.cgi?id=1381197) FPI cookies | [Github Issue](https://github.com/mrdokenny/Cookie-AutoDelete/issues/75)
+      * [1381197](https://bugzilla.mozilla.org/show_bug.cgi?id=1381197) FPI cookies | [GitHub Issue](https://github.com/mrdokenny/Cookie-AutoDelete/issues/75)
       * [1362834](https://bugzilla.mozilla.org/show_bug.cgi?id=1362834) internal cookies
 * [Link Cleaner](https://addons.mozilla.org/firefox/addon/link-cleaner/) | [GitHub](https://github.com/idlewan/link_cleaner)
   * not intended to "clean urls" in content, it is designed to clean/redirect urls you load, eg strip `utm_*` parameters on all domains
