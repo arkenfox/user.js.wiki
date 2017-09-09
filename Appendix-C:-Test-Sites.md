@@ -1,4 +1,4 @@
-Here is a list of various websites in which to test your browser. You should enable Javascript (JS) on these sites for the tests to present a worst-case scenario. In reality, you should control JS and XSS (cross site scripting) on sites with add-ons such as NoScript, uMatrix, uBlock Origin, among others, to reduce the possibility of fingerprinting attacks.
+Here is a list of various websites in which to test your browser. You should enable Javascript (JS) on these sites for the tests to present a worst-case scenario. In reality, you should control JS and XSS (cross site scripting) on sites with extensions such as NoScript, uMatrix, uBlock Origin, among others, to reduce the possibility of fingerprinting attacks.
 
 If you would like to submit a test page to be added to this list, please post the details [here](https://github.com/ghacksuserjs/ghacks-user.js/issues/6) for consideration, thanks.
 
@@ -59,7 +59,7 @@ If you would like to submit a test page to be added to this list, please post th
 - [ETags](http://lucb1e.com/rp/cookielesscookies/) - **h**ttp://lucb1e.com/rp/cookielesscookies/
    * Tracking via cache (even RAM only) even across browser restarts
 - [Evercookie](https://samy.pl/evercookie/) - **h**ttps://samy.pl/evercookie/
-- [Firefox Add-ons](http://thehackerblog.com/addon_scanner/) - **h**ttp://thehackerblog.com/addon_scanner/
+- [Firefox Extensions](http://thehackerblog.com/addon_scanner/) - **h**ttp://thehackerblog.com/addon_scanner/
 - [localStorage](http://www.filldisk.com/) - **h**ttp://www.filldisk.com/
 - [HSTS Supercookie](http://www.radicalresearch.co.uk/lab/hstssupercookies) - **h**ttp://www.radicalresearch.co.uk/lab/hstssupercookies
 - [HSTS [sniffly]](http://zyan.scripts.mit.edu/sniffly/) - **h**ttp://zyan.scripts.mit.edu/sniffly/
