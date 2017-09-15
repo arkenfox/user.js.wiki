@@ -7,10 +7,10 @@ Extensions can be more powerful than a preference, such as offering whitelists/b
 If you would like to submit a privacy or security related extension to be added to this list, please post the details [here](https://github.com/ghacksuserjs/ghacks-user.js/issues/211) for consideration, thanks.
 
 Legend:
+- <sup>✔ [Privacy]</sup> privacy policy link
 - :green_heart: Extension under development
 - :purple_heart: Extension maybe / depends
 - :broken_heart: Extension nah
-- <sup>✔ [Privacy]</sup> privacy policy link
 
 ### :small_orange_diamond: Recommended Extensions
 These are all, where applicable, best configured to `deny-all` and whitelist.
