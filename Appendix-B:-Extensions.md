@@ -10,7 +10,7 @@ Legend:
 - :green_heart: Extension under development
 - :purple_heart: Extension maybe / depends
 - :broken_heart: Extension nah
-- <sup>✔ [Privacy]</sup> privacy respecting policy link
+- <sup>✔ [Privacy]</sup> privacy policy link
 
 ### :small_orange_diamond: Recommended Extensions
 These are all, where applicable, best configured to `deny-all` and whitelist.
