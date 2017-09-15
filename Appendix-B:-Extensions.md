@@ -10,6 +10,7 @@ Legend:
 - :green_heart: Extension under development
 - :purple_heart: Extension maybe / depends
 - :broken_heart: Extension nah
+- <sup>✔ [Privacy]</sup> privacy respecting policy link
 
 ### :small_orange_diamond: Recommended Extensions
 These are all, where applicable, best configured to `deny-all` and whitelist.
@@ -33,7 +34,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 
 ### :small_orange_diamond: Recommended Legacy Extensions
 
-* :green_heart: [uMatrix](https://addons.mozilla.org/firefox/addon/umatrix/) | [GitHub](https://github.com/gorhill/uMatrix)
+* :green_heart: [uMatrix](https://addons.mozilla.org/firefox/addon/umatrix/) <sup>✔ [Privacy](https://github.com/gorhill/uMatrix/wiki/Privacy-policy)</sup> | [GitHub](https://github.com/gorhill/uMatrix)
 * :green_heart: [NoScript](https://addons.mozilla.org/firefox/addon/noscript/)
 * :green_heart: [Decentraleyes](https://addons.mozilla.org/firefox/addon/decentraleyes/) | [GitHub](https://github.com/Synzvato/decentraleyes)
 * :green_heart: [CanvasBlocker](https://addons.mozilla.org/firefox/addon/canvasblocker/) | [GitHub](https://github.com/kkapsner/CanvasBlocker) | [Extension Info](https://github.com/kkapsner/CanvasBlocker/issues/112)
