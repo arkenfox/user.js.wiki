@@ -60,7 +60,7 @@ These extensions will not mask or alter any data sent or received, but may be us
 
 * :purple_heart: [SSleuth](https://addons.mozilla.org/firefox/addon/ssleuth/) <sup>✔ [Privacy](https://addons.mozilla.org/en-US/firefox/addon/ssleuth/privacy/)</sup> | [GitHub](https://github.com/sibiantony/ssleuth) | [Extension Info](https://github.com/sibiantony/ssleuth/issues/78#issuecomment-320638840) & [1322748](https://bugzilla.mozilla.org/show_bug.cgi?id=1322748)
    * Visual urlbar color/rating and one-click information on ciphers, PFS, SSL/TLS and CAs
-* [SSLPersonas](https://addons.mozilla.org/firefox/addon/sslpersonas/) | [GitHub](https://github.com/SSLPersonas/SSLPersonas) | [Website](https://sslpersonas.tobitobi.de/)
+* [SSLPersonas](https://addons.mozilla.org/firefox/addon/sslpersonas/) <sup>✔ [Privacy](https://addons.mozilla.org/en-US/firefox/addon/sslpersonas/privacy/)</sup> | [GitHub](https://github.com/SSLPersonas/SSLPersonas) | [Website](https://sslpersonas.tobitobi.de/)
    * An alternative to SSleuth, changes Firefox's (lightweight) theme according to the security status of the currently opened web site
 * [Live HTTP Headers](https://addons.mozilla.org/firefox/addon/live-http-headers-clone/)
 
