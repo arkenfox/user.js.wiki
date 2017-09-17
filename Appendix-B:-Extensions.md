@@ -34,9 +34,9 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 ### :small_orange_diamond: Recommended Legacy Extensions
 
 * :green_heart: [uMatrix](https://addons.mozilla.org/firefox/addon/umatrix/) <sup>✔ [Privacy](https://github.com/gorhill/uMatrix/wiki/Privacy-policy)</sup> | [GitHub](https://github.com/gorhill/uMatrix)
-* :green_heart: [NoScript](https://addons.mozilla.org/firefox/addon/noscript/) <sup>✔ [Privacy](https://addons.mozilla.org/en-US/firefox/addon/noscript/privacy/)</sup>
-* :green_heart: [Decentraleyes](https://addons.mozilla.org/firefox/addon/decentraleyes/) <sup>✔ [Privacy](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/privacy/)</sup> | [GitHub](https://github.com/Synzvato/decentraleyes)
-* :green_heart: [CanvasBlocker](https://addons.mozilla.org/firefox/addon/canvasblocker/) <sup>✔ [Privacy](https://addons.mozilla.org/en-US/firefox/addon/canvasblocker/privacy/)</sup> | [GitHub](https://github.com/kkapsner/CanvasBlocker) | [Extension Info](https://github.com/kkapsner/CanvasBlocker/issues/112)
+* :green_heart: [NoScript](https://addons.mozilla.org/firefox/addon/noscript/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/noscript/privacy/)</sup>
+* :green_heart: [Decentraleyes](https://addons.mozilla.org/firefox/addon/decentraleyes/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/decentraleyes/privacy/)</sup> | [GitHub](https://github.com/Synzvato/decentraleyes)
+* :green_heart: [CanvasBlocker](https://addons.mozilla.org/firefox/addon/canvasblocker/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/canvasblocker/privacy/)</sup> | [GitHub](https://github.com/kkapsner/CanvasBlocker) | [Extension Info](https://github.com/kkapsner/CanvasBlocker/issues/112)
 * :green_heart: [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) | [GitHub](https://github.com/greasemonkey/greasemonkey) | [Extension Info](https://github.com/greasemonkey/greasemonkey/milestones) | [APIs](https://github.com/greasemonkey/greasemonkey/issues/2484) | [Tracking Issue](https://github.com/greasemonkey/greasemonkey/issues/2275)
   * Allows you to run [User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts) which can do neat things
 * :green_heart: [HTTPS Everywhere](https://addons.mozilla.org/firefox/addon/https-everywhere/) <sup>✔ [Privacy](https://www.eff.org/code/privacy/policy)</sup> | [GitHub](https://github.com/EFForg/https-everywhere)
@@ -57,9 +57,9 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 
 These extensions will not mask or alter any data sent or received, but may be useful depending on your needs
 
-* :purple_heart: [SSleuth](https://addons.mozilla.org/firefox/addon/ssleuth/) <sup>✔ [Privacy](https://addons.mozilla.org/en-US/firefox/addon/ssleuth/privacy/)</sup> | [GitHub](https://github.com/sibiantony/ssleuth) | [Extension Info](https://github.com/sibiantony/ssleuth/issues/78#issuecomment-320638840) & [1322748](https://bugzilla.mozilla.org/show_bug.cgi?id=1322748)
+* :purple_heart: [SSleuth](https://addons.mozilla.org/firefox/addon/ssleuth/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/ssleuth/privacy/)</sup> | [GitHub](https://github.com/sibiantony/ssleuth) | [Extension Info](https://github.com/sibiantony/ssleuth/issues/78#issuecomment-320638840) & [1322748](https://bugzilla.mozilla.org/show_bug.cgi?id=1322748)
    * Visual urlbar color/rating and one-click information on ciphers, PFS, SSL/TLS and CAs
-* [SSLPersonas](https://addons.mozilla.org/firefox/addon/sslpersonas/) <sup>✔ [Privacy](https://addons.mozilla.org/en-US/firefox/addon/sslpersonas/privacy/)</sup> | [GitHub](https://github.com/SSLPersonas/SSLPersonas) | [Website](https://sslpersonas.tobitobi.de/)
+* [SSLPersonas](https://addons.mozilla.org/firefox/addon/sslpersonas/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/sslpersonas/privacy/)</sup> | [GitHub](https://github.com/SSLPersonas/SSLPersonas) | [Website](https://sslpersonas.tobitobi.de/)
    * An alternative to SSleuth, changes Firefox's (lightweight) theme according to the security status of the currently opened web site
 * [Live HTTP Headers](https://addons.mozilla.org/firefox/addon/live-http-headers-clone/)
 
