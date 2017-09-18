@@ -16,9 +16,8 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 
 * [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin/) <sup>✔ [Privacy](https://github.com/gorhill/uBlock/wiki/Privacy-policy)</sup> | [GitHub](https://github.com/gorhill/uBlock)
   * Essential if you are not using Mozilla's Tracking Protection and Safe Browsing
-* [Cookie AutoDelete](https://addons.mozilla.org/firefox/addon/cookie-autodelete/) | [GitHub](https://github.com/mrdokenny/Cookie-AutoDelete)
+* [Cookie AutoDelete](https://addons.mozilla.org/firefox/addon/cookie-autodelete/) <sup>✔ [Privacy](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/wiki/Privacy-Policy)</sup> | [GitHub](https://github.com/mrdokenny/Cookie-AutoDelete)
    * Tickets
-      * [1355576](https://bugzilla.mozilla.org/show_bug.cgi?id=1355576) localStorage [BUG RESOLVED FIXED]
       * [1388428](https://bugzilla.mozilla.org/show_bug.cgi?id=1388428) localStorage by host
       * [1381197](https://bugzilla.mozilla.org/show_bug.cgi?id=1381197) FPI cookies | [GitHub Issue](https://github.com/mrdokenny/Cookie-AutoDelete/issues/75)
       * [1362834](https://bugzilla.mozilla.org/show_bug.cgi?id=1362834) internal cookies
