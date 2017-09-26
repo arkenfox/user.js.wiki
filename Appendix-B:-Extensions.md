@@ -19,8 +19,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 * [Cookie AutoDelete](https://addons.mozilla.org/firefox/addon/cookie-autodelete/) <sup>✔ [Privacy](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/wiki/Privacy-Policy)</sup> | [GitHub](https://github.com/mrdokenny/Cookie-AutoDelete)
    * Tickets
       * [1388428](https://bugzilla.mozilla.org/show_bug.cgi?id=1388428) localStorage by host
-      * [1381197](https://bugzilla.mozilla.org/show_bug.cgi?id=1381197) FPI cookies | [GitHub Issue](https://github.com/mrdokenny/Cookie-AutoDelete/issues/75)
-      * [1362834](https://bugzilla.mozilla.org/show_bug.cgi?id=1362834) internal cookies
+      * [1381197](https://bugzilla.mozilla.org/show_bug.cgi?id=1381197) FPI cookies | ~~[1362834](https://bugzilla.mozilla.org/show_bug.cgi?id=1362834 "WONT FIX") internal cookies~~| [GitHub Issue](https://github.com/mrdokenny/Cookie-AutoDelete/issues/75)
 * [Link Cleaner](https://addons.mozilla.org/firefox/addon/link-cleaner/) | [GitHub](https://github.com/idlewan/link_cleaner)
   * not intended to "clean urls" in content, it is designed to clean/redirect urls you load, eg strip `utm_*` parameters on all domains
 * [Neat URL](https://addons.mozilla.org/firefox/addon/neat-url/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/neat-url/privacy/)</sup> | [GitHub](https://github.com/Smile4ever/firefoxaddons)
