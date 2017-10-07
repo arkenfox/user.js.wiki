@@ -16,6 +16,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 
 * [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin/) <sup>✔ [Privacy](https://github.com/gorhill/uBlock/wiki/Privacy-policy)</sup> | [GitHub](https://github.com/gorhill/uBlock)
   * Essential if you are not using Mozilla's Tracking Protection and Safe Browsing
+* [uMatrix](https://addons.mozilla.org/firefox/addon/umatrix/) <sup>✔ [Privacy](https://github.com/gorhill/uMatrix/wiki/Privacy-policy)</sup> | [GitHub](https://github.com/gorhill/uMatrix)
 * [Cookie AutoDelete](https://addons.mozilla.org/firefox/addon/cookie-autodelete/) <sup>✔ [Privacy](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/wiki/Privacy-Policy)</sup> | [GitHub](https://github.com/mrdokenny/Cookie-AutoDelete) | [GitHub Issue](https://github.com/mrdokenny/Cookie-AutoDelete/issues/75)
    * Fixed FF58+ [1388428](https://bugzilla.mozilla.org/show_bug.cgi?id=1388428) localStorage by host
    * Open [1381197](https://bugzilla.mozilla.org/show_bug.cgi?id=1381197) OriginAttribute + cookies (FPI, PB, ContainerID)
@@ -30,7 +31,6 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 
 ### :small_orange_diamond: Recommended Legacy Extensions
 
-* :green_heart: [uMatrix](https://addons.mozilla.org/firefox/addon/umatrix/) <sup>✔ [Privacy](https://github.com/gorhill/uMatrix/wiki/Privacy-policy)</sup> | [GitHub](https://github.com/gorhill/uMatrix)
 * :green_heart: [NoScript](https://addons.mozilla.org/firefox/addon/noscript/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/noscript/privacy/)</sup>
 * :green_heart: [Decentraleyes](https://addons.mozilla.org/firefox/addon/decentraleyes/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/decentraleyes/privacy/)</sup> | [GitHub](https://github.com/Synzvato/decentraleyes)
 * :green_heart: [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/greasemonkey/privacy/)</sup> | [GitHub](https://github.com/greasemonkey/greasemonkey) | [Extension Info](https://github.com/greasemonkey/greasemonkey/milestones) | [APIs](https://github.com/greasemonkey/greasemonkey/issues/2484) | [Tracking Issue](https://github.com/greasemonkey/greasemonkey/issues/2275)
