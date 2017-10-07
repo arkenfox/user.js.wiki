@@ -20,6 +20,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
    * Fixed FF58+ [1388428](https://bugzilla.mozilla.org/show_bug.cgi?id=1388428) localStorage by host
    * Open [1381197](https://bugzilla.mozilla.org/show_bug.cgi?id=1381197) OriginAttribute + cookies (FPI, PB, ContainerID)
    * WONTFIX ~~[1362834](https://bugzilla.mozilla.org/show_bug.cgi?id=1362834)~~ internal cookies
+* [CanvasBlocker](https://addons.mozilla.org/firefox/addon/canvasblocker/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/canvasblocker/privacy/)</sup> | [GitHub](https://github.com/kkapsner/CanvasBlocker)
 * [Neat URL](https://addons.mozilla.org/firefox/addon/neat-url/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/neat-url/privacy/)</sup> | [GitHub](https://github.com/Smile4ever/firefoxaddons)
 * [Skip Redirect](https://addons.mozilla.org/firefox/addon/skip-redirect/) | [GitHub](https://github.com/sblask/webextension-skip-redirect)
 * [Request Control](https://addons.mozilla.org/firefox/addon/requestcontrol/) | [GitHub](https://github.com/tumpio/requestcontrol)
@@ -32,7 +33,6 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 * :green_heart: [uMatrix](https://addons.mozilla.org/firefox/addon/umatrix/) <sup>✔ [Privacy](https://github.com/gorhill/uMatrix/wiki/Privacy-policy)</sup> | [GitHub](https://github.com/gorhill/uMatrix)
 * :green_heart: [NoScript](https://addons.mozilla.org/firefox/addon/noscript/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/noscript/privacy/)</sup>
 * :green_heart: [Decentraleyes](https://addons.mozilla.org/firefox/addon/decentraleyes/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/decentraleyes/privacy/)</sup> | [GitHub](https://github.com/Synzvato/decentraleyes)
-* :green_heart: [CanvasBlocker](https://addons.mozilla.org/firefox/addon/canvasblocker/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/canvasblocker/privacy/)</sup> | [GitHub](https://github.com/kkapsner/CanvasBlocker) | [Extension Info](https://github.com/kkapsner/CanvasBlocker/issues/112)
 * :green_heart: [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/greasemonkey/privacy/)</sup> | [GitHub](https://github.com/greasemonkey/greasemonkey) | [Extension Info](https://github.com/greasemonkey/greasemonkey/milestones) | [APIs](https://github.com/greasemonkey/greasemonkey/issues/2484) | [Tracking Issue](https://github.com/greasemonkey/greasemonkey/issues/2275)
   * Allows you to run [User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts) which can do neat things
 * :green_heart: [HTTPS Everywhere](https://addons.mozilla.org/firefox/addon/https-everywhere/) <sup>✔ [Privacy](https://www.eff.org/code/privacy/policy)</sup> | [GitHub](https://github.com/EFForg/https-everywhere)
