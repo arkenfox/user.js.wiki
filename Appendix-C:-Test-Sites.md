@@ -43,7 +43,7 @@ If you would like to submit a test page to be added to this list, please post th
 - [GRC Fingerprint](https://www.grc.com/fingerprints.htm) - **h**ttps://www.grc.com/fingerprints.htm
    * EV [Extended Validation] / SSL Interception check [Do you see a bright green padlock?]
 
-### :small_orange_diamond: Mozilla's Safe Browsing, Tracking Protection
+### :small_orange_diamond: Mozilla's Safe Browsing, Tracking Protection <sup>[GitHub](https://github.com/mozilla/itisatrap)</sup>
 - [Attack](https://itisatrap.org/firefox/its-an-attack.html) - **h**ttps://itisatrap.org/firefox/its-an-attack.html
 - [Blocked](https://itisatrap.org/firefox/blocked.html) - **h**ttps://itisatrap.org/firefox/blocked.html
 - [Malware](https://itisatrap.org/firefox/unwanted.html) - **h**ttps://itisatrap.org/firefox/unwanted.html
