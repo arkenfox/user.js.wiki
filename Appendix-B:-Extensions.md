@@ -35,7 +35,7 @@ These are all, where applicable, best configured to `deny-all` and whitelist.
 
 ### :small_orange_diamond: Recommended Legacy Extensions
 
-* :green_heart: [NoScript 5.1.7](https://addons.mozilla.org/en-US/firefox/addon/noscript/versions/?page=1#version-5.1.7) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/noscript/privacy/)</sup>
+* :green_heart: [NoScript 5.1.7](https://addons.mozilla.org/firefox/addon/noscript/versions/?page=1#version-5.1.7) <sup>✔ [Privacy](https://addons.mozilla.org/firefox/addon/noscript/privacy/)</sup>
    * Yes, there is a FF57+ non-legacy version, but it's pretty much utter crap right now. Use uMatrix instead
 * :purple_heart: [HTTPS by default](https://addons.mozilla.org/firefox/addon/https-by-default/) | [GitHub](https://github.com/Rob--W/https-by-default) | [Extension Info](https://github.com/Rob--W/https-by-default/issues/12) & [1370388](https://bugzilla.mozilla.org/show_bug.cgi?id=1370388)
   * changes the behavior for schemeless URLs typed in the location bar
