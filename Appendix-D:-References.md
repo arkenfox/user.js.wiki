@@ -22,7 +22,7 @@ If you would like to submit a resource link to be added to this list, please pos
 * [Mozilla Web Security Developer Guideline](https://github.com/mozilla/infosec.mozilla.org/blob/master/docs/guidelines/web_security.md) - **h**ttps://github.com/mozilla/infosec.mozilla.org/blob/master/docs/guidelines/web_security.md
 * [Tor Uplift Project](https://wiki.mozilla.org/Security/Tor_Uplift/Tracking) - **h**ttps://wiki.mozilla.org/Security/Tor_Uplift/Tracking
 
-### :small_orange_diamond: TOR
+### :small_orange_diamond: Tor
 
 * [The Tor Blog (TBB)](https://blog.torproject.org/category/tags/tbb) - **h**ttps://blog.torproject.org/category/tags/tbb
 * [Tor Browser Tickets](https://trac.torproject.org/projects/tor/report/38) - **h**ttps://trac.torproject.org/projects/tor/report/38
