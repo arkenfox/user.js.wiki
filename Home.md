@@ -3,9 +3,12 @@
 - [1.2 Backing Up](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.2-Backing-Up)
 - [1.3 Implementation](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.3-Implementation)
 - [1.4 Troubleshooting](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.4-Troubleshooting)
-- [1.5 Keeping Up To Date](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.5-Keeping-Up-To-Date)
+- [1.5 Setting Extension Permission Exceptions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.5-Setting-Extension-Permission-Exceptions)
+
+### :small_orange_diamond: Keeping Up To Date
 - [1.6 Bulk Pref Resetting [Scratchpad]](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.6-Bulk-Pref-Resetting-%5BScratchpad%5D)
-- [1.7 Setting Extension Permission Exceptions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.7-Setting-Extension-Permission-Exceptions)
+- 1.7 Additional JS Files
+- 1.8 Updater Scripts
 
 ### :small_orange_diamond: How To
 - [2.1 Multiple Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.1-Multiple-Profiles)
