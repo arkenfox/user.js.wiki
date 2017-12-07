@@ -7,7 +7,7 @@
 
 ### :small_orange_diamond: Keeping Up To Date
 - [1.6 Bulk Pref Resetting [Scratchpad]](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.6-Bulk-Pref-Resetting-%5BScratchpad%5D)
-- 1.7 Additional JS Files
+- [1.7 Additional JS Files](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.7-Additonal-JS-Files)
 - 1.8 Updater Scripts
 
 ### :small_orange_diamond: How To
