@@ -5,18 +5,18 @@
 - [1.4 Troubleshooting](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.4-Troubleshooting)
 - [1.5 Lock Prefs](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.5-Lock-Prefs)
 
-### :small_orange_diamond: Maintenance
-- [1.6 Bulk Pref Resetting [Scratchpad]](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.6-Bulk-Pref-Resetting-%5BScratchpad%5D)
-- [1.7 Additional JS Files](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.7-Additonal-JS-Files)
-- [1.8 Updater Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.8-Updater-Scripts)
-
 ### :small_orange_diamond: Profiles
 - [2.1 Multiple Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.1-Multiple-Profiles)
 - [2.2 Multiple Profiles [Firefox Portable]](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.2-Multiple-Profiles-%5BFirefox-Portable%5D)
 - [2.3 Concurrent Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.3-Concurrent-Profiles)
 
+### :small_orange_diamond: Maintenance
+- [3.1 Bulk Pref Resetting [Scratchpad]](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-Bulk-Pref-Resetting-%5BScratchpad%5D)
+- [3.2 Additional JS Files](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.2-Additonal-JS-Files)
+- [3.3 Updater Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.3-Updater-Scripts)
+
 ### :small_orange_diamond: Further Hardening
-- [B: Extensions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-B:-Extensions)
+- [4.1 Extensions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.1-Extensions)
 - [1.5 Setting Extension Permission Exceptions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.5-Setting-Extension-Permission-Exceptions)
 - [3.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts)
 - [3.3 uBlock Origin](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.3-uBlock-Origin)
