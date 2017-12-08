@@ -18,9 +18,7 @@
 
 ### :small_orange_diamond: Scripts
 - [3.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts)
-- 3.2 NoScript
 - [3.3 uBlock Origin](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.3-uBlock-Origin)
-- 3.4 uMatrix
 - [3.5 Request Control](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.5-Request-Control)
 - [3.6 Redirector](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.6-Redirector)
 
