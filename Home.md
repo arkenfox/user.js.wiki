@@ -18,10 +18,11 @@
 ### :small_orange_diamond: Further Hardening
 - [4.1 Extensions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.1-Extensions)
    - [4.1.1 Setting Extension Permission Exceptions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.1.1-Setting-Extension-Permission-Exceptions)
-- [3.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts)
-- [3.3 uBlock Origin](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.3-uBlock-Origin)
-- [3.5 Request Control](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.5-Request-Control)
-- [4.1 Search Engines](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.1-Search-Engines)
+- 4.2 Extension Scripts
+  - [4.2.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.2.1-User-Scripts)
+  - [4.2.2 uBlock Origin](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.2.2-uBlock-Origin)
+  - [4.2.3 Request Control](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.2.3-Request-Control)
+- [4.3 Search Engines](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.3-Search-Engines)
 
 ### :small_orange_diamond: Appendix
 - [C: Test Sites](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-C:-Test-Sites)
