@@ -17,7 +17,7 @@
 
 ### :small_orange_diamond: Further Hardening
 - [4.1 Extensions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.1-Extensions)
-- [1.5 Setting Extension Permission Exceptions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.5-Setting-Extension-Permission-Exceptions)
+   - [4.1.1 Setting Extension Permission Exceptions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.1.1-Setting-Extension-Permission-Exceptions)
 - [3.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts)
 - [3.3 uBlock Origin](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.3-uBlock-Origin)
 - [3.5 Request Control](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.5-Request-Control)
