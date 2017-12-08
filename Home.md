@@ -16,11 +16,10 @@
 - [2.3 Concurrent Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.3-Concurrent-Profiles)
 - [2.4 Lock Prefs](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.4-Lock-Prefs)
 
-### :small_orange_diamond: Scripts
+### :small_orange_diamond: Further Hardening
 - [3.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-User-Scripts)
 - [3.3 uBlock Origin](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.3-uBlock-Origin)
 - [3.5 Request Control](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.5-Request-Control)
-- [3.6 Redirector](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.6-Redirector)
 
 ### :small_orange_diamond: Search
 - [4.1 Search Engines](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.1-Search-Engines)
