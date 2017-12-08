@@ -3,8 +3,9 @@
 - [1.2 Backing Up](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.2-Backing-Up)
 - [1.3 Implementation](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.3-Implementation)
 - [1.4 Troubleshooting](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.4-Troubleshooting)
+- [2.4 Lock Prefs](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.4-Lock-Prefs)
 
-### :small_orange_diamond: Keeping Up To Date
+### :small_orange_diamond: Maintenance
 - [1.6 Bulk Pref Resetting [Scratchpad]](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.6-Bulk-Pref-Resetting-%5BScratchpad%5D)
 - [1.7 Additional JS Files](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.7-Additonal-JS-Files)
 - [1.8 Updater Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.8-Updater-Scripts)
@@ -13,7 +14,6 @@
 - [2.1 Multiple Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.1-Multiple-Profiles)
 - [2.2 Multiple Profiles [Firefox Portable]](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.2-Multiple-Profiles-%5BFirefox-Portable%5D)
 - [2.3 Concurrent Profiles](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.3-Concurrent-Profiles)
-- [2.4 Lock Prefs](https://github.com/ghacksuserjs/ghacks-user.js/wiki/2.4-Lock-Prefs)
 
 ### :small_orange_diamond: Further Hardening
 - [B: Extensions](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-B:-Extensions)
