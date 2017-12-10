@@ -21,7 +21,6 @@
 - 4.2 Extension Scripts
   - [4.2.1 User Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.2.1-User-Scripts)
   - [4.2.2 uBlock Origin](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.2.2-uBlock-Origin)
-  - [4.2.3 Request Control](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.2.3-Request-Control)
   - [4.2.4 Header Editor](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.2.4-Header-Editor)
 - [4.3 Search Engines](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.3-Search-Engines)
 
