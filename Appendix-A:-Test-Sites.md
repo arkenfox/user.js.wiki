@@ -58,8 +58,6 @@ If you would like to submit a test page to be added to this list, please post th
 - [CSS History Leak](http://lcamtuf.coredump.cx/yahh/) <sup>2</sup> - **h**ttp://lcamtuf.coredump.cx/yahh/
 - [DNS Leak](https://www.dnsleaktest.com/) - **h**ttps://www.dnsleaktest.com/
 - [DNS Spoofability](https://www.grc.com/dns/dns.htm) - **h**ttps://www.grc.com/dns/dns.htm
-- [ETags](http://lucb1e.com/rp/cookielesscookies/) - **h**ttp://lucb1e.com/rp/cookielesscookies/
-   * Tracking via cache (even RAM only) even across browser restarts
 - [Evercookie](https://samy.pl/evercookie/) - **h**ttps://samy.pl/evercookie/
 - [Firefox Extensions](http://thehackerblog.com/addon_scanner/) - **h**ttp://thehackerblog.com/addon_scanner/
 - [localStorage](http://www.filldisk.com/) - **h**ttp://www.filldisk.com/
