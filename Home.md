@@ -12,7 +12,7 @@
 
 ### :small_orange_diamond: Maintenance
 - [3.1 Bulk Pref Resetting [Scratchpad]](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.1-Bulk-Pref-Resetting-%5BScratchpad%5D)
-- [3.2 Additional JS Files](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.2-Additonal-JS-Files)
+- [3.2 Applying Your Changes](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.2-Applying-Your-Changes)
 - [3.3 Updater Scripts](https://github.com/ghacksuserjs/ghacks-user.js/wiki/3.3-Updater-Scripts)
 
 ### :small_orange_diamond: Further Hardening
