@@ -20,6 +20,7 @@ If you would like to submit a resource link to be added to this list, please pos
 * [Mozilla Security Blog](https://blog.mozilla.org/security/) - **h**ttps://blog.mozilla.org/security/
 * [Mozilla Source Tree Docs](https://firefox-source-docs.mozilla.org/) - **h**ttps://firefox-source-docs.mozilla.org/
 * [Mozilla Web Security Developer Guideline](https://github.com/mozilla/infosec.mozilla.org/blob/master/docs/guidelines/web_security.md) - **h**ttps://github.com/mozilla/infosec.mozilla.org/blob/master/docs/guidelines/web_security.md
+* [Mozilla Wiki: Privacy Features](https://wiki.mozilla.org/Privacy/Features/) - **h**ttps://wiki.mozilla.org/Privacy/Features/
 * [Tor Uplift Project](https://wiki.mozilla.org/Security/Tor_Uplift/Tracking) - **h**ttps://wiki.mozilla.org/Security/Tor_Uplift/Tracking
 
 ### :small_orange_diamond: Tor
