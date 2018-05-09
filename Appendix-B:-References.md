@@ -5,6 +5,8 @@ If you would like to submit a resource link to be added to this list, please pos
 * [Bugzilla](https://bugzilla.mozilla.org/describecomponents.cgi?product=Firefox) - **h**ttps://bugzilla.mozilla.org/describecomponents.cgi?product=Firefox
 * [DXR](https://dxr.mozilla.org/mozilla-central/source/) - **h**ttps://dxr.mozilla.org/mozilla-central/source/
 * Firefox "about:" URLs: `about:about`
+* [Firefox Enterprise: Policies](https://support.mozilla.org/products/firefox-enterprise/policies-enterprise) - **h**ttps://support.mozilla.org/products/firefox-enterprise/policies-enterprise
+   * [Policy Templates](https://github.com/mozilla/policy-templates) - **h**ttps://github.com/mozilla/policy-templates
 * [Firefox Hardware Report](https://hardware.metrics.mozilla.com/) - **h**ttps://hardware.metrics.mozilla.com/
 * [Firefox Release Notes](https://www.mozilla.org/firefox/releases/) - **h**ttps://www.mozilla.org/firefox/releases/
    * [Developer Release Notes](https://developer.mozilla.org/Firefox/Releases) - **h**ttps://developer.mozilla.org/Firefox/Releases
