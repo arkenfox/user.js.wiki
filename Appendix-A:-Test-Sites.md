@@ -4,7 +4,7 @@ If you would like to submit a test page to be added to this list, please post th
 
 ### :small_orange_diamond: Fingerprinting
 - [Panopticlick](https://panopticlick.eff.org/) - **h**ttps://panopticlick.eff.org/
-- [JoDonym](http://ip-check.info/?lang=en) - **h**ttp://ip-check.info/?lang=en
+- [JonDonym](http://ip-check.info/?lang=en) - **h**ttp://ip-check.info/?lang=en
 - [Am I Unique?](https://amiunique.org/) - **h**ttps://amiunique.org/
 - [Browserprint](https://browserprint.info/test) - **h**ttps://browserprint.info/test
    * [GitHub](https://github.com/qqTYXn7/browserprint) - **h**ttps://github.com/qqTYXn7/browserprint
