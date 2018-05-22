@@ -7,6 +7,7 @@ If you would like to submit a resource link to be added to this list, please pos
 * Firefox "about:" URLs: `about:about`
 * [Firefox Enterprise: Policies](https://support.mozilla.org/products/firefox-enterprise/policies-enterprise) - **h**ttps://support.mozilla.org/products/firefox-enterprise/policies-enterprise
    * [Policy Templates](https://github.com/mozilla/policy-templates) - **h**ttps://github.com/mozilla/policy-templates
+   * [Enterprise Policy Generator](https://addons.mozilla.org/firefox/addon/enterprise-policy-generator/) - **h**ttps://addons.mozilla.org/firefox/addon/enterprise-policy-generator/
 * [Firefox Hardware Report](https://hardware.metrics.mozilla.com/) - **h**ttps://hardware.metrics.mozilla.com/
 * [Firefox Release Notes](https://www.mozilla.org/firefox/releases/) - **h**ttps://www.mozilla.org/firefox/releases/
    * [Developer Release Notes](https://developer.mozilla.org/Firefox/Releases) - **h**ttps://developer.mozilla.org/Firefox/Releases
