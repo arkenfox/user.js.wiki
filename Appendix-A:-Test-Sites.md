@@ -14,7 +14,7 @@ If you would like to submit a test page to be added to this list, please post th
 
 ### :small_orange_diamond: Multiple Tests [single page]
 - [Whoer](https://whoer.net/) - **h**ttps://whoer.net/
-- [5who](http://5who.net/?type=extend) - **h**ttp://5who.net/?type=extend
+- ~~[5who](http://5who.net/?type=extend) - **h**ttp://5who.net/?type=extend~~
 - [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
 - [Fingerprintjs2](https://valve.github.io/fingerprintjs2/) - **h**ttps://valve.github.io/fingerprintjs2/
 - [IP/DNS Leak](https://ipleak.net/) - **h**ttps://ipleak.net/
