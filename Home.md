@@ -27,5 +27,5 @@
 - [4.3 Search Engines](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.3-Search-Engines)
 
 ### :small_orange_diamond: Appendix
-- [A: Test Sites](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-A:-Test-Sites)
-- [B: References](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-b:-References)
+- [A: Test Sites](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-A---Test-Sites)
+- [B: References](https://github.com/ghacksuserjs/ghacks-user.js/wiki/Appendix-B---References)
