@@ -32,7 +32,6 @@ If you would like to submit a resource link to be added to this list, please pos
 * [Tor Browser Tickets](https://trac.torproject.org/projects/tor/report/38) - **h**ttps://trac.torproject.org/projects/tor/report/38
    * [Fingerprinting](https://trac.torproject.org/projects/tor/query?keywords=~tbb-fingerprinting) - **h**ttps://trac.torproject.org/projects/tor/query?keywords=~tbb-fingerprinting
 * [The Design and Implementation of the Tor Browser](https://www.torproject.org/projects/torbrowser/design/) - **h**ttps://www.torproject.org/projects/torbrowser/design/
-* Arthur Edelstein's tracking of [open bugzilla tickets](https://bugzilla.mozilla.org/buglist.cgi?bug_status=__open__&email1=arthuredelstein%40gmail.com&emailcc1=1&emailtype1=exact&list_id=13920180)
 
 ### :small_orange_diamond: Other
 
