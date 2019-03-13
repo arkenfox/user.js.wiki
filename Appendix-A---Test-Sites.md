@@ -5,7 +5,8 @@ If you would like to submit a test page to be added to this list, please post th
 ### :star: Shameless Self Promotion
 - [TorZillaPrint](https://ghacksuserjs.github.io/TorZillaPrint/TorZillaPrint.html) - **h**ttps://ghacksuserjs.github.io/TorZillaPrint/TorZillaPrint.html
   * [GitHub](https://github.com/ghacksuserjs/TorZillaPrint) - **h**ttps://github.com/ghacksuserjs/TorZillaPrint
-  * A work-in-progress: I got tired of testing things (and remembering where they where) over numerous sites, so this is my solution.
+  * A work-in-progress: for Firefox and Tor Browser (read the readme)
+  * I got tired of testing things (and remembering where they all where) over numerous sites, and some tests were missing, so this is my solution
   * Any JS wizards wishing to help out would be highly welcomed and earn my undying love :kiss: 
 
 ### :small_orange_diamond: Fingerprinting
