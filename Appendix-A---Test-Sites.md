@@ -2,7 +2,16 @@ Here is a list of various websites in which to test your browser. You should ena
 
 If you would like to submit a test page to be added to this list, please post the details [here](https://github.com/ghacksuserjs/ghacks-user.js/issues/6) for consideration, thanks.
 
+### :star: Shameless Self Promotion
+- [TorZillaPrint](https://ghacksuserjs.github.io/TorZillaPrint/TorZillaPrint.html) - **h**ttps://ghacksuserjs.github.io/TorZillaPrint/TorZillaPrint.html
+  * [GitHub](https://github.com/ghacksuserjs/TorZillaPrint) - **h**ttps://github.com/ghacksuserjs/TorZillaPrint
+  * A work-in-progress: I got tired of testing things (and remembering where they where) over numerous sites, so this is my solution.
+  * Any JS wizards wishing to help out would be highly welcomed and earn my undying love :kiss: 
+
 ### :small_orange_diamond: Fingerprinting
+
+These are good sources to grab information on your results in one hit, but **do not read too much into their entropy figures** - see [this comment](https://github.com/ghacksuserjs/ghacks-user.js/issues/620#issue-403016669)
+
 - [Panopticlick](https://panopticlick.eff.org/) - **h**ttps://panopticlick.eff.org/
 - [JonDonym](http://ip-check.info/?lang=en) - **h**ttp://ip-check.info/?lang=en
 - [Am I Unique?](https://amiunique.org/) - **h**ttps://amiunique.org/
@@ -14,6 +23,7 @@ If you would like to submit a test page to be added to this list, please post th
    * requires 3rd party cookies to work
 
 ### :small_orange_diamond: Multiple Tests [single page]
+- [Privacycheck](https://privacycheck.sec.lrz.de/index.html) - **h**ttps://privacycheck.sec.lrz.de/index.html
 - [Whoer](https://whoer.net/) - **h**ttps://whoer.net/
 - [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
 - [IP/DNS Leak](https://ipleak.net/) - **h**ttps://ipleak.net/
