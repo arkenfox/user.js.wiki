@@ -7,7 +7,7 @@ If you would like to submit a test page to be added to this list, please post th
   * [GitHub](https://github.com/ghacksuserjs/TorZillaPrint) - **h**ttps://github.com/ghacksuserjs/TorZillaPrint
   * A work-in-progress: for Firefox and Tor Browser (read the readme)
   * I got tired of testing things (and remembering where they all where) over numerous sites, and some tests were missing, so this is my solution
-  * Any JS wizards wishing to help out would be highly welcomed and earn my undying love :kiss: 
+  * Any JS wizards wishing to help out would be highly welcomed :kiss: 
 
 ### :small_orange_diamond: Fingerprinting
 
