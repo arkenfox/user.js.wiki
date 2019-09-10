@@ -17,10 +17,6 @@ These are good sources to grab information on your results in one hit, but **do 
 - [Am I Unique?](https://amiunique.org/) - **h**ttps://amiunique.org/
 - [Browserprint](https://browserprint.info/test) - **h**ttps://browserprint.info/test
    * [GitHub](https://github.com/qqTYXn7/browserprint) - **h**ttps://github.com/qqTYXn7/browserprint
-- [Unique Machine](http://www.uniquemachine.org/) - **h**ttp://www.uniquemachine.org/
-- [Fingerprintjs2](https://valve.github.io/fingerprintjs2/) - **h**ttps://valve.github.io/fingerprintjs2/
-- [Inria](https://extensions.inrialpes.fr/) - **h**ttps://extensions.inrialpes.fr/
-   * requires 3rd party cookies to work
 
 ### :small_orange_diamond: Multiple Tests [single page]
 - [Privacycheck](https://privacycheck.sec.lrz.de/index.html) - **h**ttps://privacycheck.sec.lrz.de/index.html
