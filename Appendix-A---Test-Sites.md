@@ -19,19 +19,17 @@ These are good sources to grab information on your results in one hit, but **do 
    * [GitHub](https://github.com/qqTYXn7/browserprint) - **h**ttps://github.com/qqTYXn7/browserprint
 
 ### :small_orange_diamond: Multiple Tests [single page]
-- [Privacycheck](https://privacycheck.sec.lrz.de/index.html) - **h**ttps://privacycheck.sec.lrz.de/index.html
-- [Whoer](https://whoer.net/) - **h**ttps://whoer.net/
 - [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
+- [HTML5 Test](https://html5test.com/) - **h**ttps://html5test.com/
 - [IP/DNS Leak](https://ipleak.net/) - **h**ttps://ipleak.net/
 - [IP Duh](https://ipduh.com/anonymity-check/) - **h**ttps://ipduh.com/anonymity-check/
-- [Zscaler](http://securitypreview.zscaler.com/) - **h**ttp://securitypreview.zscaler.com/
-   * Security overview from phishing & malware & botnet connections, XSS, various exe/virus delivery mechanisms etc
+- [Whoer](https://whoer.net/) - **h**ttps://whoer.net/
 
 ### :small_orange_diamond: Multiple Tests [multi-page]
 - [BrowserSpy.dk](https://browserspy.dk/) - **h**ttps://browserspy.dk/
 - [BrowserLeaks](https://www.browserleaks.com/) - **h**ttps://www.browserleaks.com/
 - [CanvasBlocker Test Pages](https://canvasblocker.kkapsner.de/test/) - **h**ttps://canvasblocker.kkapsner.de/test/
-- [HTML5 Test](https://html5test.com/) - **h**ttps://html5test.com/
+- [Privacycheck](https://privacycheck.sec.lrz.de/index.html) - **h**ttps://privacycheck.sec.lrz.de/index.html
 
 ### :small_orange_diamond: Encryption / Ciphers / SSL/TLS / Certificates
 - [BadSSL](https://badssl.com/) - **h**ttps://badssl.com/
