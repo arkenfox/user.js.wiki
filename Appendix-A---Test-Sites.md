@@ -7,7 +7,6 @@ If you would like to submit a test page to be added to this list, please post th
   * [GitHub](https://github.com/ghacksuserjs/TorZillaPrint) - **h**ttps://github.com/ghacksuserjs/TorZillaPrint
   * A work-in-progress: for Firefox and Tor Browser (read the readme)
   * I got tired of testing things (and remembering where they all where) over numerous sites, and some tests were missing, so this is my solution
-  * Any JS wizards wishing to help out would be highly welcomed :kiss: 
 
 ### :small_orange_diamond: Fingerprinting
 
@@ -23,6 +22,8 @@ These are good sources to grab information on your results in one hit, but **do 
 - [HTML5 Test](https://html5test.com/) - **h**ttps://html5test.com/
 - [IP/DNS Leak](https://ipleak.net/) - **h**ttps://ipleak.net/
 - [IP Duh](https://ipduh.com/anonymity-check/) - **h**ttps://ipduh.com/anonymity-check/
+- [Permissions](https://permission.site/) - **h**ttps://permission.site/
+   * [GitHub](https://github.com/chromium/permission.site) - **h**ttps://github.com/chromium/permission.site
 - [Whoer](https://whoer.net/) - **h**ttps://whoer.net/
 
 ### :small_orange_diamond: Multiple Tests [multi-page]
