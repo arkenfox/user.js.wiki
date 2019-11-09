@@ -12,10 +12,11 @@ If you would like to submit a test page to be added to this list, please post th
 
 These are good sources to grab information on your results in one hit, but **do not read too much into their entropy figures** - see [this comment](https://github.com/ghacksuserjs/ghacks-user.js/issues/620#issue-403016669)
 
-- [Panopticlick](https://panopticlick.eff.org/) - **h**ttps://panopticlick.eff.org/
 - [Am I Unique?](https://amiunique.org/) - **h**ttps://amiunique.org/
 - [Browserprint](https://browserprint.info/test) - **h**ttps://browserprint.info/test
    * [GitHub](https://github.com/qqTYXn7/browserprint) - **h**ttps://github.com/qqTYXn7/browserprint
+- [Device Info](https://www.deviceinfo.me/) - **h**ttps://www.deviceinfo.me/
+- [Panopticlick](https://panopticlick.eff.org/) - **h**ttps://panopticlick.eff.org/
 
 ### :small_orange_diamond: Multiple Tests [single page]
 - [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
