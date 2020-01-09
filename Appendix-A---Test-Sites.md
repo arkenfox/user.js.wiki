@@ -1,14 +1,8 @@
 Here is a list of various websites in which to test your browser. You should enable Javascript (JS) on these sites for the tests to present a worst-case scenario. In reality, you should control JS and XSS (cross site scripting) on sites with extensions such as NoScript, uMatrix, uBlock Origin, among others, to reduce the possibility of fingerprinting attacks.
 
-### :star: Shameless Self Promotion
-- [TorZillaPrint](https://ghacksuserjs.github.io/TorZillaPrint/TorZillaPrint.html) - **h**ttps://ghacksuserjs.github.io/TorZillaPrint/TorZillaPrint.html
-  * [GitHub](https://github.com/ghacksuserjs/TorZillaPrint) - **h**ttps://github.com/ghacksuserjs/TorZillaPrint
-  * A work-in-progress: for Firefox and Tor Browser (read the readme)
-  * I got tired of testing things (and remembering where they all where) over numerous sites, and some tests were missing, so this is my solution
-
 ### :small_orange_diamond: Fingerprinting
 
-These are good sources to grab information on your results in one hit, but **do not read too much into their entropy figures** - see [this comment](https://github.com/ghacksuserjs/ghacks-user.js/issues/620#issue-403016669)
+These are good sources to grab information on your results in one hit, but **do not read too much into their entropy figures** as the data is tainted
 
 - [Am I Unique?](https://amiunique.org/) - **h**ttps://amiunique.org/
 - [Browserprint](https://browserprint.info/test) - **h**ttps://browserprint.info/test
