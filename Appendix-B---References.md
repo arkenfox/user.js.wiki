@@ -1,5 +1,3 @@
-If you would like to submit a resource link to be added to this list, please post the details [here](https://github.com/ghacksuserjs/ghacks-user.js/issues/65) for consideration, thanks.
-
 ### :small_orange_diamond: Mozilla
 
 * [Bugzilla](https://bugzilla.mozilla.org/describecomponents.cgi?product=Firefox) - **h**ttps://bugzilla.mozilla.org/describecomponents.cgi?product=Firefox
