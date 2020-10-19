@@ -11,9 +11,8 @@
 * [Firefox Release Notes](https://www.mozilla.org/firefox/releases/) - **h**ttps://www.mozilla.org/firefox/releases/
    * [Developer Release Notes](https://developer.mozilla.org/Firefox/Releases) - **h**ttps://developer.mozilla.org/Firefox/Releases
 * [Firefox Release Schedule](https://wiki.mozilla.org/RapidRelease/Calendar) - **h**ttps://wiki.mozilla.org/RapidRelease/Calendar
-* [Firefox Site Compatibility](https://www.fxsitecompat.com/en-CA/) - **h**ttps://www.fxsitecompat.com/en-CA/
-   * [Documents](https://www.fxsitecompat.com/en-CA/docs/) - **h**ttps://www.fxsitecompat.com/en-CA/docs/
-   * [RSS Feed](https://www.fxsitecompat.com/en-CA/index.xml) - **h**ttps://www.fxsitecompat.com/en-CA/index.xml
+* ~~[Firefox Site Compatibility](https://www.fxsitecompat.com/en-CA/) - **h**ttps://www.fxsitecompat.com/en-CA/~~
+   * ~~[Documents](https://www.fxsitecompat.com/en-CA/docs/) - **h**ttps://www.fxsitecompat.com/en-CA/docs/~~
 * [Firefox Telemetry Dashboards](https://telemetry.mozilla.org/) - **h**ttps://telemetry.mozilla.org/
 * [Mozilla Developer Network](https://developer.mozilla.org/) - **h**ttps://developer.mozilla.org/
    * [Firefox Docs](https://developer.mozilla.org/Firefox) - **h**ttps://developer.mozilla.org/Firefox
