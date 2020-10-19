@@ -26,5 +26,5 @@
 - [4.3 Search Engines](https://github.com/arkenfox/user.js/wiki/4.3-Search-Engines)
 
 ### :small_orange_diamond: Appendix
-- [A: Test Sites](https://github.com/arkenfox/user.js/wiki/Appendix-A---Test-Sites)
-- [B: References](https://github.com/arkenfox/user.js/wiki/Appendix-B---References)
+- [A: Test Sites](https://github.com/arkenfox/user.js/wiki/Appendix-A-Test-Sites)
+- [B: References](https://github.com/arkenfox/user.js/wiki/Appendix-B-References)
