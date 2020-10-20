@@ -23,7 +23,6 @@
   - [4.2.2 uBlock Origin](https://github.com/arkenfox/user.js/wiki/4.2.2-uBlock-Origin)
   - [4.2.3 uMatrix](https://github.com/arkenfox/user.js/wiki/4.2.3-uMatrix)
   - [4.2.4 Header Editor](https://github.com/arkenfox/user.js/wiki/4.2.4-Header-Editor)
-- [4.3 Search Engines](https://github.com/arkenfox/user.js/wiki/4.3-Search-Engines)
 
 ### :small_orange_diamond: Appendix
 - [A: Test Sites](https://github.com/arkenfox/user.js/wiki/Appendix-A-Test-Sites)
