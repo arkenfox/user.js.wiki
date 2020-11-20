@@ -6,7 +6,7 @@ These are good sources to grab information on your results in one hit, but **do 
 
 - [Am I Unique?](https://amiunique.org/) - **h**ttps://amiunique.org/
 - [Device Info](https://www.deviceinfo.me/) - **h**ttps://www.deviceinfo.me/
-- [Panopticlick](https://panopticlick.eff.org/) - **h**ttps://panopticlick.eff.org/
+- [Cover Your Tracks](https://coveryourtracks.eff.org/) - **h**ttps://coveryourtracks.eff.org/ [formerly Panopticlick]
 
 ### :small_orange_diamond: Multiple Tests [single page]
 - [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
