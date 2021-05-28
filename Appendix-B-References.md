@@ -1,7 +1,6 @@
 ### :small_orange_diamond: Mozilla
 
 * [Bugzilla](https://bugzilla.mozilla.org/describecomponents.cgi?product=Firefox) - **h**ttps://bugzilla.mozilla.org/describecomponents.cgi?product=Firefox
-* ~~[Code: DXR](https://dxr.mozilla.org/mozilla-central/source/) - **h**ttps://dxr.mozilla.org/mozilla-central/source/~~
 * [Code: Searchfox](https://searchfox.org/) - **h**ttps://searchfox.org/
 * Firefox "about:" URLs: `about:about`
 * [Firefox Enterprise: Policies](https://support.mozilla.org/products/firefox-enterprise/policies-enterprise) - **h**ttps://support.mozilla.org/products/firefox-enterprise/policies-enterprise
@@ -12,8 +11,6 @@
 * [Firefox Release Notes](https://www.mozilla.org/firefox/releases/) - **h**ttps://www.mozilla.org/firefox/releases/
    * [Developer Release Notes](https://developer.mozilla.org/Firefox/Releases) - **h**ttps://developer.mozilla.org/Firefox/Releases
 * [Firefox Release Schedule](https://wiki.mozilla.org/RapidRelease/Calendar) - **h**ttps://wiki.mozilla.org/RapidRelease/Calendar
-* ~~[Firefox Site Compatibility](https://www.fxsitecompat.com/en-CA/) - **h**ttps://www.fxsitecompat.com/en-CA/~~
-   * ~~[Documents](https://www.fxsitecompat.com/en-CA/docs/) - **h**ttps://www.fxsitecompat.com/en-CA/docs/~~
 * [Firefox Telemetry Dashboards](https://telemetry.mozilla.org/) - **h**ttps://telemetry.mozilla.org/
 * [Mozilla Developer Network](https://developer.mozilla.org/) - **h**ttps://developer.mozilla.org/
    * [Firefox Docs](https://developer.mozilla.org/Firefox) - **h**ttps://developer.mozilla.org/Firefox
@@ -33,9 +30,6 @@
 * [The Design and Implementation of the Tor Browser](https://www.torproject.org/projects/torbrowser/design/) - **h**ttps://www.torproject.org/projects/torbrowser/design/
 * [Tor Browser Tickets](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues) - **h**ttps://gitlab.torproject.org/tpo/applications/tor-browser/-/issues
 * [Fingerprinting](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues?scope=all&utf8=✓&state=opened&label_name[]=Fingerprinting) - **h**ttps://gitlab.torproject.org/tpo/applications/tor-browser/-/issues?scope=all&utf8=✓&state=opened&label_name[]=Fingerprinting
-* ⚠️ **Obsolete**: trac.torpoject: locked June 2020, server will be discontinued Dec 2020
-  * [Tor Browser Tickets](https://trac.torproject.org/projects/tor/report/38) - **h**ttps://trac.torproject.org/projects/tor/report/38
-  * [Fingerprinting](https://trac.torproject.org/projects/tor/query?keywords=~tbb-fingerprinting) - **h**ttps://trac.torproject.org/projects/tor/query?keywords=~tbb-fingerprinting
 
 ### :small_orange_diamond: Other
 
