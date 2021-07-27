@@ -21,7 +21,6 @@
 - 4.2 Extension Scripts / Rules / Filters
   - [4.2.1 User Scripts](https://github.com/arkenfox/user.js/wiki/4.2.1-User-Scripts)
   - [4.2.2 uBlock Origin](https://github.com/arkenfox/user.js/wiki/4.2.2-uBlock-Origin)
-  - [4.2.3 uMatrix](https://github.com/arkenfox/user.js/wiki/4.2.3-uMatrix)
   - [4.2.4 Header Editor](https://github.com/arkenfox/user.js/wiki/4.2.4-Header-Editor)
 
 ### :small_orange_diamond: Appendix
