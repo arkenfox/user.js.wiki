@@ -4,7 +4,6 @@
 - [1.3 Implementation](https://github.com/arkenfox/user.js/wiki/1.3-Implementation)
 - [1.4 Troubleshooting](https://github.com/arkenfox/user.js/wiki/1.4-Troubleshooting)
 - [1.5 Lock Prefs](https://github.com/arkenfox/user.js/wiki/1.5-Lock-Prefs)
-- [1.6 Firefox Android](https://github.com/arkenfox/user.js/wiki/1.6-Firefox-Android)
 
 ### :small_orange_diamond: Profiles
 - [2.1 Multiple Profiles](https://github.com/arkenfox/user.js/wiki/2.1-Multiple-Profiles)
