@@ -20,7 +20,6 @@ These are good sources to grab information on your results in one hit, but **do 
 - [Whoer](https://whoer.net/) - **h**ttps://whoer.net/
 
 ### :small_orange_diamond: Multiple Tests [multi-page]
-- [BrowserSpy.dk](https://browserspy.dk/) - **h**ttps://browserspy.dk/
 - [BrowserLeaks](https://www.browserleaks.com/) - **h**ttps://www.browserleaks.com/
 - [CanvasBlocker Test Pages](https://canvasblocker.kkapsner.de/test/) - **h**ttps://canvasblocker.kkapsner.de/test/
 - [Privacycheck](https://privacycheck.sec.lrz.de/index.html) - **h**ttps://privacycheck.sec.lrz.de/index.html
