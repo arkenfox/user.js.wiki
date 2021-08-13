@@ -32,7 +32,6 @@ These are good sources to grab information on your results in one hit, but **do 
 - [Fortify](https://www.fortify.net/sslcheck.html) - **h**ttps://www.fortify.net/sslcheck.html
 - [How's My SSL](https://www.howsmyssl.com/) - **h**ttps://www.howsmyssl.com/
 - [GRC Fingerprint](https://www.grc.com/fingerprints.htm) - **h**ttps://www.grc.com/fingerprints.htm
-   * EV [Extended Validation] / SSL Interception check [Do you see a bright green padlock?]
 
 ### :small_orange_diamond: Mozilla's Safe Browsing, Tracking Protection <sup>[GitHub](https://github.com/mozilla/itisatrap)</sup>
 - [Attack](https://itisatrap.org/firefox/its-an-attack.html) - **h**ttps://itisatrap.org/firefox/its-an-attack.html
