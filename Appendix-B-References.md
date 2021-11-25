@@ -26,7 +26,7 @@
 
 ### :small_orange_diamond: Tor Project
 
-* [The Tor Blog (TBB)](https://blog.torproject.org/) - **h**ttps://blog.torproject.org/
+* [Tor Blog](https://blog.torproject.org/) - **h**ttps://blog.torproject.org/
 * [Tor Project Forum](https://forum.torproject.net/) - **h**ttps://forum.torproject.net/
 * [Tor Browser Issues](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues) - **h**ttps://gitlab.torproject.org/tpo/applications/tor-browser/-/issues
 * [Fingerprinting](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues?scope=all&utf8=✓&state=opened&label_name[]=Fingerprinting) - **h**ttps://gitlab.torproject.org/tpo/applications/tor-browser/-/issues?scope=all&utf8=✓&state=opened&label_name[]=Fingerprinting
