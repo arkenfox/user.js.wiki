@@ -24,12 +24,13 @@
 * [Mozilla Wiki: Privacy Features](https://wiki.mozilla.org/Privacy/Features/) - **h**ttps://wiki.mozilla.org/Privacy/Features/
 * [Tor Uplift Project](https://wiki.mozilla.org/Security/Tor_Uplift/Tracking) - **h**ttps://wiki.mozilla.org/Security/Tor_Uplift/Tracking
 
-### :small_orange_diamond: Tor
+### :small_orange_diamond: Tor Project
 
-* [The Tor Blog (TBB)](https://blog.torproject.org/category/tags/tbb) - **h**ttps://blog.torproject.org/category/tags/tbb
-* [The Design and Implementation of the Tor Browser](https://www.torproject.org/projects/torbrowser/design/) - **h**ttps://www.torproject.org/projects/torbrowser/design/
-* [Tor Browser Tickets](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues) - **h**ttps://gitlab.torproject.org/tpo/applications/tor-browser/-/issues
+* [The Tor Blog (TBB)](https://blog.torproject.org/) - **h**ttps://blog.torproject.org/
+* [Tor Project Forum](https://forum.torproject.net/) - **h**ttps://forum.torproject.net/
+* [Tor Browser Issues](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues) - **h**ttps://gitlab.torproject.org/tpo/applications/tor-browser/-/issues
 * [Fingerprinting](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues?scope=all&utf8=✓&state=opened&label_name[]=Fingerprinting) - **h**ttps://gitlab.torproject.org/tpo/applications/tor-browser/-/issues?scope=all&utf8=✓&state=opened&label_name[]=Fingerprinting
+* [The Design and Implementation of the Tor Browser](https://www.torproject.org/projects/torbrowser/design/) - **h**ttps://www.torproject.org/projects/torbrowser/design/
 
 ### :small_orange_diamond: Other
 
