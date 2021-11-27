@@ -16,9 +16,6 @@
 
 ### :small_orange_diamond: Further Hardening
 - [4.1 Extensions](https://github.com/arkenfox/user.js/wiki/4.1-Extensions)
-- 4.2 Extension Scripts / Rules / Filters
-  - [4.2.1 User Scripts](https://github.com/arkenfox/user.js/wiki/4.2.1-User-Scripts)
-  - [4.2.2 uBlock Origin](https://github.com/arkenfox/user.js/wiki/4.2.2-uBlock-Origin)
 
 ### :small_orange_diamond: Appendix
 - [A: Test Sites](https://github.com/arkenfox/user.js/wiki/Appendix-A-Test-Sites)
