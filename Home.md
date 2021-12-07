@@ -15,3 +15,5 @@
 ### :small_orange_diamond: Appendix
 - [A: Test Sites](https://github.com/arkenfox/user.js/wiki/Appendix-A-Test-Sites)
 - [B: References](https://github.com/arkenfox/user.js/wiki/Appendix-B-References)
+
+Note: the wiki is being rewritten and restructured. All the `2.x` pages (about profiles) were not arkenfox specific and have been removed, in case you were wondering, until the entire wiki is updated to the new version
