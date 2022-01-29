@@ -12,7 +12,7 @@
    - These ten or so items cover 99% of issues
 - [3.3 Overrides [To RFP or Not]](https://github.com/arkenfox/user.js/wiki/3.3-Overrides-%5BTo-RFP-or-Not%5D)
    - RFP is not strictly required
-- [3.4 Apply + Update + Maintain](https://github.com/arkenfox/user.js/wiki/3.4-Apply---Update--Maintain)
+- [3.4 Apply + Update + Maintain](https://github.com/arkenfox/user.js/wiki/3.4-Apply-&-Update-&-Maintain)
    - I hope you didn't skip any reading getting here
 - [3.5 prefsCleaner](https://github.com/arkenfox/user.js/wiki/3.5-prefsCleaner)
    - It is important to reset prefs
