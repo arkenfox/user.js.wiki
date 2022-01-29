@@ -2,7 +2,7 @@
 - [1.1 To Arkenfox or Not](https://github.com/arkenfox/user.js/wiki/1.1-to-arkenfox-or-not)
 
 🟦 BASICS
-- [2.1 User.js](https://github.com/arkenfox/user.js/wiki/2.1-Userjs)
+- [2.1 User.js](https://github.com/arkenfox/user.js/wiki/2.1-User.js)
 - [2.2 Backup](https://github.com/arkenfox/user.js/wiki/2.2-Backup)
 
 🟦 IMPLEMENT
