@@ -1,8 +1,25 @@
-enjoy
+🟦 DECIDE
+- [1.1 To Arkenfox or Not](https://github.com/arkenfox/user.js/wiki/1.1-to-arkenfox-or-not)
 
-### :small_orange_diamond: Further Hardening
+🟦 BASICS
+- [2.1 User.js](https://github.com/arkenfox/user.js/wiki/2.1-Userjs)
+- [2.2 Backup](https://github.com/arkenfox/user.js/wiki/2.2-Backup)
+
+🟦 IMPLEMENT
+- [3.1 Overrides](https://github.com/arkenfox/user.js/wiki/3.1-Overrides)
+   - You will need to make changes in a `user-overrides.js`
+- [3.2 Overrides [Common]](https://github.com/arkenfox/user.js/wiki/3.2-Overrides-%5BCommon%5D)
+   - These ten or so items cover 99% of issues
+- [3.3 Overrides [To RFP or Not]](https://github.com/arkenfox/user.js/wiki/3.3-Overrides-%5BTo-RFP-or-Not%5D)
+   - RFP is not strictly required
+- [3.4 Apply + Update + Maintain](https://github.com/arkenfox/user.js/wiki/3.4-Apply---Update--Maintain)
+   - I hope you didn't skip any reading getting here
+- [3.5 prefsCleaner](https://github.com/arkenfox/user.js/wiki/3.5-prefsCleaner)
+   - It is important to reset prefs
+
+🟦 HARDEN
 - [4.1 Extensions](https://github.com/arkenfox/user.js/wiki/4.1-Extensions)
 
-### :small_orange_diamond: Appendix
-- [A: Test Sites](https://github.com/arkenfox/user.js/wiki/Appendix-A-Test-Sites)
-- [B: References](https://github.com/arkenfox/user.js/wiki/Appendix-B-References)
+🟦 ADVANCED
+- [5.1 Updater Options](https://github.com/arkenfox/user.js/wiki/5.1-Updater-%5BOptions%5D)
+- [5.2 Troubleshooting](https://github.com/arkenfox/user.js/wiki/5.2-Troubleshooting)
