@@ -23,3 +23,8 @@
 🟦 ADVANCED
 - [5.1 Updater Options](https://github.com/arkenfox/user.js/wiki/5.1-Updater-%5BOptions%5D)
 - [5.2 Troubleshooting](https://github.com/arkenfox/user.js/wiki/5.2-Troubleshooting)
+
+🟦 APPENDICES
+- [Appendix A Test Sites](https://github.com/arkenfox/user.js/wiki/Appendix-A-Test-Sites)
+- [Appendix B References](https://github.com/arkenfox/user.js/wiki/Appendix-B-References)
+
