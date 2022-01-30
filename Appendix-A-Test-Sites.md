@@ -1,4 +1,4 @@
-🟩 FOREWORD
+🟩 **FOREWORD**
 
 These are tests that are not specifically for fingerprinting purposes, which you can find in Appendix B
 
