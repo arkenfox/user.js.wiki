@@ -27,5 +27,5 @@
 
 🟦 APPENDICES
 - [Appendix A Test Sites](https://github.com/arkenfox/user.js/wiki/Appendix-A-Test-Sites)
-- [Appendix B References](https://github.com/arkenfox/user.js/wiki/Appendix-B-References)
+- [Appendix C References](https://github.com/arkenfox/user.js/wiki/Appendix-C-References)
 
