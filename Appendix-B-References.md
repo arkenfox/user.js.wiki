@@ -1,9 +1,9 @@
 🟪 Mozilla
 
-* [Bugzilla](https://support.mozilla.org/products/firefox-enterprise/policies-customization-enterprise/policies-overview-enterprise) - **h**ttps://support.mozilla.org/products/firefox-enterprise/policies-customization-enterprise/policies-overview-enterprise
+* [Bugzilla](https://bugzilla.mozilla.org/describecomponents.cgi) - **h**ttps://bugzilla.mozilla.org/describecomponents.cgi
 * [Code: Searchfox](https://searchfox.org/) - **h**ttps://searchfox.org/
 * Firefox "about:" URLs: `about:about`
-* [Firefox Enterprise: Policies](https://support.mozilla.org/products/firefox-enterprise/policies-enterprise) - **h**ttps://support.mozilla.org/products/firefox-enterprise/policies-enterprise
+* [Firefox Enterprise: Policies](https://support.mozilla.org/products/firefox-enterprise/policies-customization-enterprise/policies-overview-enterprise) - **h**ttps://support.mozilla.org/products/firefox-enterprise/policies-customization-enterprise/policies-overview-enterprise
    * [Policy Templates](https://github.com/mozilla/policy-templates) - **h**ttps://github.com/mozilla/policy-templates
    * [Enterprise Policy Generator](https://addons.mozilla.org/firefox/addon/enterprise-policy-generator/) - **h**ttps://addons.mozilla.org/firefox/addon/enterprise-policy-generator/
 * [Firefox Hardware Report](https://data.firefox.com/dashboard/hardware) - **h**ttps://data.firefox.com/dashboard/hardware
