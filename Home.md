@@ -7,18 +7,19 @@
 
 🟦 IMPLEMENT
 - [3.1 Overrides](https://github.com/arkenfox/user.js/wiki/3.1-Overrides)
-   - You will need to make changes in a `user-overrides.js`
+   - everyone needs a `user-overrides.js`
 - [3.2 Overrides [Common]](https://github.com/arkenfox/user.js/wiki/3.2-Overrides-%5BCommon%5D)
-   - These ten or so items cover 99% of issues
+   - check it once: 10 items cover 99% of issues
 - [3.3 Overrides [To RFP or Not]](https://github.com/arkenfox/user.js/wiki/3.3-Overrides-%5BTo-RFP-or-Not%5D)
-   - RFP is not strictly required
+   - RFP breaks fuck all, but you have options
 - [3.4 Apply & Update & Maintain](https://github.com/arkenfox/user.js/wiki/3.4-Apply-&-Update-&-Maintain)
-   - I hope you didn't skip any reading getting here
+   - it's so simple even a peacock can understand it
 - [3.5 prefsCleaner](https://github.com/arkenfox/user.js/wiki/3.5-prefsCleaner)
-   - It is important to reset prefs
+   - always run prefCleaner
 
 🟦 HARDEN
 - [4.1 Extensions](https://github.com/arkenfox/user.js/wiki/4.1-Extensions)
+   - uBlock Origin is a must, add some filters
 
 🟦 ADVANCED
 - [5.1 Updater Options](https://github.com/arkenfox/user.js/wiki/5.1-Updater-%5BOptions%5D)
