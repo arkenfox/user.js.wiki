@@ -1,4 +1,4 @@
-🟪 Mozilla
+#### 🟪 MOZILLA
 
 * [Bugzilla](https://bugzilla.mozilla.org/describecomponents.cgi) - **h**ttps://bugzilla.mozilla.org/describecomponents.cgi
 * [Code: Searchfox](https://searchfox.org/) - **h**ttps://searchfox.org/
@@ -22,7 +22,7 @@
 * [Mozilla Web Security Developer Guideline](https://github.com/mozilla/infosec.mozilla.org/blob/master/docs/guidelines/web_security.md) - **h**ttps://github.com/mozilla/infosec.mozilla.org/blob/master/docs/guidelines/web_security.md
 * [Tor Uplift Project](https://wiki.mozilla.org/Security/Tor_Uplift/Tracking) - **h**ttps://wiki.mozilla.org/Security/Tor_Uplift/Tracking
 
-🟪 Tor Project
+#### 🟪 TOR PROJECT
 
 * [Tor Blog](https://blog.torproject.org/) - **h**ttps://blog.torproject.org/
 * [Tor Project Forum](https://forum.torproject.net/) - **h**ttps://forum.torproject.net/
@@ -30,7 +30,7 @@
 * [Fingerprinting](https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues?scope=all&utf8=✓&state=opened&label_name[]=Fingerprinting) - **h**ttps://gitlab.torproject.org/tpo/applications/tor-browser/-/issues?scope=all&utf8=✓&state=opened&label_name[]=Fingerprinting
 * [The Design and Implementation of the Tor Browser](https://www.torproject.org/projects/torbrowser/design/) - **h**ttps://www.torproject.org/projects/torbrowser/design/
 
-🟪 Other
+#### 🟪 OTHER
 
 * [Autoconfig Intro](https://github.com/Theemim/GeckoAutoconfigIntro) by [Theemim](https://github.com/Theemim) - **h**ttps://github.com/Theemim/GeckoAutoconfigIntro
 * CVEs (Common Vulnerabilities and Exposures)
