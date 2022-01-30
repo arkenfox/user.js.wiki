@@ -11,13 +11,15 @@ These are tests that are not specifically for fingerprinting purposes, which you
 
 ---
 
-#### 🟪 MOZILLA <sup>[github](https://github.com/mozilla/itisatrap)</sup>
+#### 🟪 MOZILLA
 
 - [Attack](https://itisatrap.org/firefox/its-an-attack.html) - **h**ttps://itisatrap.org/firefox/its-an-attack.html
 - [Blocked](https://itisatrap.org/firefox/blocked.html) - **h**ttps://itisatrap.org/firefox/blocked.html
 - [Malware](https://itisatrap.org/firefox/unwanted.html) - **h**ttps://itisatrap.org/firefox/unwanted.html
 - [Phishing](https://itisatrap.org/firefox/its-a-trap.html) - **h**ttps://itisatrap.org/firefox/its-a-trap.html
 - [Tracking](https://itisatrap.org/firefox/its-a-tracker.html) - **h**ttps://itisatrap.org/firefox/its-a-tracker.html
+
+<sup>[github](https://github.com/mozilla/itisatrap)</sup>
 
 ---
 
