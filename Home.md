@@ -9,7 +9,7 @@
 - [3.1 Overrides](https://github.com/arkenfox/user.js/wiki/3.1-Overrides)
    - everyone needs a `user-overrides.js`
 - [3.2 Overrides [Common]](https://github.com/arkenfox/user.js/wiki/3.2-Overrides-%5BCommon%5D)
-   - check it once: 10 items cover 99% of issues
+   - check it once: less than 10 items cover 99% of issues
 - [3.3 Overrides [To RFP or Not]](https://github.com/arkenfox/user.js/wiki/3.3-Overrides-%5BTo-RFP-or-Not%5D)
    - RFP breaks fuck all, but you have options
 - [3.4 Apply & Update & Maintain](https://github.com/arkenfox/user.js/wiki/3.4-Apply-&-Update-&-Maintain)
