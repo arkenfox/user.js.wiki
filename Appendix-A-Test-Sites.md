@@ -7,7 +7,7 @@ These are tests that are not specifically for fingerprinting purposes, which you
 🟪 **BROWSERS**
 
 - [PrivacyTests.org](https://privacytests.org/) - **h**ttps://privacytests.org/ <sup>[github](https://github.com/arthuredelstein/privacytests.org)</sup>
-   - Not a test, but a weekly independent report of how default browsers fare in various privacy tests
+   - Not a test, but a regular independent report of how default browsers fare in various privacy tests
 
 ---
 
