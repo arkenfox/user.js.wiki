@@ -15,7 +15,7 @@
 - [3.4 Apply & Update & Maintain](https://github.com/arkenfox/user.js/wiki/3.4-Apply-&-Update-&-Maintain)
    - it's so simple even a peacock can understand it
 - [3.5 prefsCleaner](https://github.com/arkenfox/user.js/wiki/3.5-prefsCleaner)
-   - always run prefCleaner
+   - always run prefsCleaner
 
 #### 🟦 HARDEN
 - [4.1 Extensions](https://github.com/arkenfox/user.js/wiki/4.1-Extensions)
