@@ -6,7 +6,7 @@ These are tests that are not specifically for fingerprinting purposes, which you
 
 🟪 **BROWSERS**
 
-- [PrivacyTests.org](https://privacytests.org/) - **h**ttps://privacytests.org/ <sup>[github](https://github.com/arthuredelstein/privacytests.org)</sup>
+- [PrivacyTests.org](https://privacytests.org/) | <sup>[github](https://github.com/arthuredelstein/privacytests.org)</sup> - **h**ttps://privacytests.org/
    - Not a test, but a regular independent report of how default browsers fare in various privacy tests
 
 ---
@@ -35,6 +35,7 @@ These are tests that are not specifically for fingerprinting purposes, which you
 
 - [CSS Exfil Vulnerability](https://www.mike-gualtieri.com/css-exfil-vulnerability-tester) - **h**ttps://www.mike-gualtieri.com/css-exfil-vulnerability-tester
 - [CSS History Leak](https://earthlng.github.io/testpages/visited_links.html) <sup>1</sup> - **h**ttps://earthlng.github.io/testpages/visited_links.html
+- [CSS History Leak](https://frantzmiccoli.github.io/visited-captcha-history/) | <sup>[github](https://github.com/frantzmiccoli/visited-captcha-history)</sup> - **h**ttps://frantzmiccoli.github.io/visited-captcha-history/
 - [DNS Leak](https://www.dnsleaktest.com/) - **h**ttps://www.dnsleaktest.com/
 - [DNS Spoofability](https://www.grc.com/dns/dns.htm) - **h**ttps://www.grc.com/dns/dns.htm
 - [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
