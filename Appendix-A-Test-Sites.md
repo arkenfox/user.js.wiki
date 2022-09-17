@@ -39,6 +39,7 @@ These are tests that are not specifically for fingerprinting purposes, which you
 - [DNS Leak](https://www.dnsleaktest.com/) - **h**ttps://www.dnsleaktest.com/
 - [DNS Spoofability](https://www.grc.com/dns/dns.htm) - **h**ttps://www.grc.com/dns/dns.htm
 - [Do I Leak?](https://www.doileak.com/) - **h**ttps://www.doileak.com/
+- [Evil Traps](https://eviltrap.site/) - **h**ttps://eviltrap.site/
 - [Firefox Storage Test](https://firefox-storage-test.glitch.me/) - **h**ttps://firefox-storage-test.glitch.me/
 - [HTML5](https://www.youtube.com/html5) - **h**ttps://www.youtube.com/html5
 - [HTML5 Test](https://html5test.com/) - **h**ttps://html5test.com/
@@ -47,12 +48,10 @@ These are tests that are not specifically for fingerprinting purposes, which you
 - [IPv6 Leak](https://ipv6leak.com/) - **h**ttps://ipv6leak.com/
 - [Keyboard Events](https://w3c.github.io/uievents/tools/key-event-viewer.html) - **h**ttps://w3c.github.io/uievents/tools/key-event-viewer.html
    - [Hotkeys Testing](https://rawgit.com/jeresig/jquery.hotkeys/master/test-static-01.html) - **h**ttps://rawgit.com/jeresig/jquery.hotkeys/master/test-static-01.html
-- [Permissions](https://permission.site/) - **h**ttps://permission.site/
-   - [GitHub](https://github.com/chromium/permission.site) - **h**ttps://github.com/chromium/permission.site
+- [Permissions](https://permission.site/) | <sup>[github](https://github.com/chromium/permission.site)</sup> - **h**ttps://permission.site/
 - [Ping Spotter](https://armin.dev/apps/ping-spotter/) - **h**ttps://armin.dev/apps/ping-spotter/
 - [Popup Killer](https://www.kephyr.com/popupkillertest/index.html) - **h**ttps://www.kephyr.com/popupkillertest/index.html
-- [Punycode](https://www.xn--80ak6aa92e.com/) - **h**ttps://www.xn--80ak6aa92e.com/ (www . apple . com)
-   - [Article](https://www.xudongz.com/blog/2017/idn-phishing/) by author of PoC
+- [Punycode](https://www.xn--80ak6aa92e.com/) | <sup>[article](https://www.xudongz.com/blog/2017/idn-phishing/)</sup> - **h**ttps://www.xn--80ak6aa92e.com/ (www . apple . com)
 - [Redirects](https://jigsaw.w3.org/HTTP/300/Overview.html) - **h**ttps://jigsaw.w3.org/HTTP/300/Overview.html
 - [Referer Headers](https://www.darklaunch.com/tools/test-referer) - **h**ttps://www.darklaunch.com/tools/test-referer
 - [rel=noopener](https://mathiasbynens.github.io/rel-noopener/) - **h**ttps://mathiasbynens.github.io/rel-noopener/
