@@ -1,6 +1,6 @@
 #### 🟩 FOREWORD
 
-TBA
+Any probabilities or entropy from test sites are [COMPLETE NONSENSE](https://arkenfox.github.io/thorin/items/01aboutfingerprinting.html?view=presenter#50)
 
 ---
 
